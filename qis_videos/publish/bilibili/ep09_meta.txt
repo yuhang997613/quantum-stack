@@ -1,0 +1,24 @@
+# 性能: qis_perf 分析器实战 | QIS 教学系列 EP09
+
+掌握 qis_perf 性能分析工具. 实战: 跑 LLM 推理, 解读 IPC/停顿/热点, 多基线对比, 优化 23%.
+
+## 章节
+00:00 开场
+00:30 前置: 第8集
+01:00 内容开始
+
+## 配套资源
+- 仓库: https://github.com/weavesummer/WeaveSummer
+- 演示脚本: demos/ep09_perf
+- 规范文档: qis_spec/QIS-1_v1.0_spec.md
+- 视频脚本: qis_videos/demos/ep09_*/
+
+## Tags
+#QIS #性能分析 #qis_perf #IPC #热点 #基线对比
+
+## 订阅
+- 每周三、周日 18:00 更新
+- 三连支持 (点赞/投币/收藏)
+- 评论区提问, 优先回复
+
+#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证

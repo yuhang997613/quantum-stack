@@ -1,0 +1,22 @@
+# 5-Stage Compilation Pipeline | QIS Tutorial Series EP03
+
+展示 .qs 源文件如何变成 .qis2 二进制: Parse → HIR → MIR → LIR → Emit. 深入 qslc 源码, 看每阶段的优化.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep03_compile_pipeline
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, 编译器, qslc, AST, HIR, LIR, Rust
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

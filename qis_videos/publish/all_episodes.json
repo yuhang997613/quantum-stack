@@ -1,0 +1,647 @@
+{
+  "episodes": [
+    {
+      "ep": 1,
+      "title_zh": "什么是 QIS: 量子-波统一指令集",
+      "title_en": "What is QIS: Quantum-Wave Unified ISA",
+      "duration_min": 18,
+      "difficulty": 1,
+      "tags": [
+        "QIS",
+        "指令集",
+        "量子计算",
+        "波计算",
+        "RISC-V扩展"
+      ],
+      "thumbnail": "ep01_hello_qis.png",
+      "summary": "本集介绍 QIS 的设计动机: 为什么需要⟪量子-波统一⟫指令集? 对比传统 CPU、AI 加速器、量子计算的痛点, 提出⟪一切皆波⟫的设计哲学.",
+      "demo_dir": "demos/ep01_hello_qis",
+      "prerequisites": [],
+      "bilibili": "# 什么是 QIS: 量子-波统一指令集 | QIS 教学系列 EP01\n\n本集介绍 QIS 的设计动机: 为什么需要⟪量子-波统一⟫指令集? 对比传统 CPU、AI 加速器、量子计算的痛点, 提出⟪一切皆波⟫的设计哲学.\n\n## 章节\n00:00 开场\n00:30 无前置\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep01_hello_qis\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep01_*/\n\n## Tags\n#QIS #指令集 #量子计算 #波计算 #RISC-V扩展\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# What is QIS: Quantum-Wave Unified ISA | QIS Tutorial Series EP01\n\n本集介绍 QIS 的设计动机: 为什么需要⟪量子-波统一⟫指令集? 对比传统 CPU、AI 加速器、量子计算的痛点, 提出⟪一切皆波⟫的设计哲学.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep01_hello_qis\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 指令集, 量子计算, 波计算, RISC-V扩展\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP01 开场"
+        },
+        {
+          "time": "03:36",
+          "title": "前置知识"
+        },
+        {
+          "time": "07:12",
+          "title": "核心内容"
+        },
+        {
+          "time": "10:48",
+          "title": "实战演示"
+        },
+        {
+          "time": "14:24",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "title_zh": "18 条核心指令详解",
+      "title_en": "18 Core Instructions Deep Dive",
+      "duration_min": 22,
+      "difficulty": 1,
+      "tags": [
+        "QIS",
+        "指令集",
+        "汇编",
+        "QQ",
+        "QFT",
+        "MAC",
+        "MRT"
+      ],
+      "thumbnail": "ep02_18_instructions.png",
+      "summary": "逐条讲解 QIS 的 18 条核心指令: QOP/WOP/MOP/TOP/SYS 五族, 重点是操作码、延迟、典型用例.",
+      "demo_dir": "demos/ep02_18_instructions",
+      "prerequisites": [
+        1
+      ],
+      "bilibili": "# 18 条核心指令详解 | QIS 教学系列 EP02\n\n逐条讲解 QIS 的 18 条核心指令: QOP/WOP/MOP/TOP/SYS 五族, 重点是操作码、延迟、典型用例.\n\n## 章节\n00:00 开场\n00:30 前置: 第1集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep02_18_instructions\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep02_*/\n\n## Tags\n#QIS #指令集 #汇编 #QQ #QFT #MAC #MRT\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# 18 Core Instructions Deep Dive | QIS Tutorial Series EP02\n\n逐条讲解 QIS 的 18 条核心指令: QOP/WOP/MOP/TOP/SYS 五族, 重点是操作码、延迟、典型用例.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep02_18_instructions\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 指令集, 汇编, QQ, QFT, MAC, MRT\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP02 开场"
+        },
+        {
+          "time": "04:24",
+          "title": "前置知识"
+        },
+        {
+          "time": "08:48",
+          "title": "核心内容"
+        },
+        {
+          "time": "13:12",
+          "title": "实战演示"
+        },
+        {
+          "time": "17:36",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "title_zh": "5 阶段编译流水线",
+      "title_en": "5-Stage Compilation Pipeline",
+      "duration_min": 20,
+      "difficulty": 2,
+      "tags": [
+        "QIS",
+        "编译器",
+        "qslc",
+        "AST",
+        "HIR",
+        "LIR",
+        "Rust"
+      ],
+      "thumbnail": "ep03_compile_pipeline.png",
+      "summary": "展示 .qs 源文件如何变成 .qis2 二进制: Parse → HIR → MIR → LIR → Emit. 深入 qslc 源码, 看每阶段的优化.",
+      "demo_dir": "demos/ep03_compile_pipeline",
+      "prerequisites": [
+        1,
+        2
+      ],
+      "bilibili": "# 5 阶段编译流水线 | QIS 教学系列 EP03\n\n展示 .qs 源文件如何变成 .qis2 二进制: Parse → HIR → MIR → LIR → Emit. 深入 qslc 源码, 看每阶段的优化.\n\n## 章节\n00:00 开场\n00:30 前置: 第1, 2集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep03_compile_pipeline\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep03_*/\n\n## Tags\n#QIS #编译器 #qslc #AST #HIR #LIR #Rust\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# 5-Stage Compilation Pipeline | QIS Tutorial Series EP03\n\n展示 .qs 源文件如何变成 .qis2 二进制: Parse → HIR → MIR → LIR → Emit. 深入 qslc 源码, 看每阶段的优化.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep03_compile_pipeline\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 编译器, qslc, AST, HIR, LIR, Rust\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP03 开场"
+        },
+        {
+          "time": "04:00",
+          "title": "前置知识"
+        },
+        {
+          "time": "08:00",
+          "title": "核心内容"
+        },
+        {
+          "time": "12:00",
+          "title": "实战演示"
+        },
+        {
+          "time": "16:00",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "title_zh": "Wave Domain 编程模型",
+      "title_en": "Wave Domain Programming Model",
+      "duration_min": 16,
+      "difficulty": 2,
+      "tags": [
+        "QIS",
+        "波域",
+        "复数",
+        "PSI",
+        "Wave",
+        "8子系统"
+      ],
+      "thumbnail": "ep04_wave_domain.png",
+      "summary": "理解「一切皆波」在 QIS 中的实际意义. 介绍 Wave/WavePacket 统一表示, 8 个核心算子, 跨子系统数据流.",
+      "demo_dir": "demos/ep04_wave_domain",
+      "prerequisites": [
+        1
+      ],
+      "bilibili": "# Wave Domain 编程模型 | QIS 教学系列 EP04\n\n理解「一切皆波」在 QIS 中的实际意义. 介绍 Wave/WavePacket 统一表示, 8 个核心算子, 跨子系统数据流.\n\n## 章节\n00:00 开场\n00:30 前置: 第1集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep04_wave_domain\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep04_*/\n\n## Tags\n#QIS #波域 #复数 #PSI #Wave #8子系统\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# Wave Domain Programming Model | QIS Tutorial Series EP04\n\n理解「一切皆波」在 QIS 中的实际意义. 介绍 Wave/WavePacket 统一表示, 8 个核心算子, 跨子系统数据流.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep04_wave_domain\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 波域, 复数, PSI, Wave, 8子系统\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP04 开场"
+        },
+        {
+          "time": "03:12",
+          "title": "前置知识"
+        },
+        {
+          "time": "06:24",
+          "title": "核心内容"
+        },
+        {
+          "time": "09:36",
+          "title": "实战演示"
+        },
+        {
+          "time": "12:48",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "title_zh": "复数寄存器 PSI 实战",
+      "title_en": "Complex Register PSI in Action",
+      "duration_min": 18,
+      "difficulty": 2,
+      "tags": [
+        "QIS",
+        "PSI",
+        "复数寄存器",
+        "量子态",
+        "Bell态"
+      ],
+      "thumbnail": "ep05_psi.png",
+      "summary": "学会在程序中使用 PSI 寄存器. 实战: 用 PSI 模拟 Bell 态制备, 演示复数运算.",
+      "demo_dir": "demos/ep05_psi",
+      "prerequisites": [
+        4
+      ],
+      "bilibili": "# 复数寄存器 PSI 实战 | QIS 教学系列 EP05\n\n学会在程序中使用 PSI 寄存器. 实战: 用 PSI 模拟 Bell 态制备, 演示复数运算.\n\n## 章节\n00:00 开场\n00:30 前置: 第4集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep05_psi\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep05_*/\n\n## Tags\n#QIS #PSI #复数寄存器 #量子态 #Bell态\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# Complex Register PSI in Action | QIS Tutorial Series EP05\n\n学会在程序中使用 PSI 寄存器. 实战: 用 PSI 模拟 Bell 态制备, 演示复数运算.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep05_psi\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, PSI, 复数寄存器, 量子态, Bell态\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP05 开场"
+        },
+        {
+          "time": "03:36",
+          "title": "前置知识"
+        },
+        {
+          "time": "07:12",
+          "title": "核心内容"
+        },
+        {
+          "time": "10:48",
+          "title": "实战演示"
+        },
+        {
+          "time": "14:24",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 6,
+      "title_zh": "MoE 路由与 MRT 指令",
+      "title_en": "MoE Routing and MRT Instruction",
+      "duration_min": 15,
+      "difficulty": 2,
+      "tags": [
+        "QIS",
+        "MoE",
+        "MRT",
+        "MSP",
+        "LLM",
+        "8专家"
+      ],
+      "thumbnail": "ep06_moe.png",
+      "summary": "掌握 MoE 路由指令. 实战: 8 expert top-2 路由, 模拟 LLM 推理路径.",
+      "demo_dir": "demos/ep06_moe",
+      "prerequisites": [
+        1,
+        2
+      ],
+      "bilibili": "# MoE 路由与 MRT 指令 | QIS 教学系列 EP06\n\n掌握 MoE 路由指令. 实战: 8 expert top-2 路由, 模拟 LLM 推理路径.\n\n## 章节\n00:00 开场\n00:30 前置: 第1, 2集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep06_moe\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep06_*/\n\n## Tags\n#QIS #MoE #MRT #MSP #LLM #8专家\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# MoE Routing and MRT Instruction | QIS Tutorial Series EP06\n\n掌握 MoE 路由指令. 实战: 8 expert top-2 路由, 模拟 LLM 推理路径.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep06_moe\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, MoE, MRT, MSP, LLM, 8专家\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP06 开场"
+        },
+        {
+          "time": "03:00",
+          "title": "前置知识"
+        },
+        {
+          "time": "06:00",
+          "title": "核心内容"
+        },
+        {
+          "time": "09:00",
+          "title": "实战演示"
+        },
+        {
+          "time": "12:00",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 7,
+      "title_zh": "BARRIER 同步与多 PCU",
+      "title_en": "BARRIER Sync and Multi-PCU",
+      "duration_min": 20,
+      "difficulty": 3,
+      "tags": [
+        "QIS",
+        "BARRIER",
+        "PCU",
+        "NoC",
+        "多核",
+        "同步"
+      ],
+      "thumbnail": "ep07_barrier.png",
+      "summary": "理解 QIS 的多 PCU 同步模型. 实战: 16 PCU 矩阵分块 + BARRIER 同步 + 性能分析.",
+      "demo_dir": "demos/ep07_barrier",
+      "prerequisites": [
+        1,
+        2
+      ],
+      "bilibili": "# BARRIER 同步与多 PCU | QIS 教学系列 EP07\n\n理解 QIS 的多 PCU 同步模型. 实战: 16 PCU 矩阵分块 + BARRIER 同步 + 性能分析.\n\n## 章节\n00:00 开场\n00:30 前置: 第1, 2集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep07_barrier\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep07_*/\n\n## Tags\n#QIS #BARRIER #PCU #NoC #多核 #同步\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# BARRIER Sync and Multi-PCU | QIS Tutorial Series EP07\n\n理解 QIS 的多 PCU 同步模型. 实战: 16 PCU 矩阵分块 + BARRIER 同步 + 性能分析.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep07_barrier\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, BARRIER, PCU, NoC, 多核, 同步\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP07 开场"
+        },
+        {
+          "time": "04:00",
+          "title": "前置知识"
+        },
+        {
+          "time": "08:00",
+          "title": "核心内容"
+        },
+        {
+          "time": "12:00",
+          "title": "实战演示"
+        },
+        {
+          "time": "16:00",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 8,
+      "title_zh": "调试: qis_debugger 与 GDB 插件",
+      "title_en": "Debugging: qis_debugger and GDB Plugin",
+      "duration_min": 22,
+      "difficulty": 2,
+      "tags": [
+        "QIS",
+        "调试",
+        "qis_debugger",
+        "qis_gdb",
+        "VCD",
+        "GTKWave"
+      ],
+      "thumbnail": "ep08_debugging.png",
+      "summary": "学会调试 QIS 程序. 实战: 单步跟踪 + GDB 集成 + VCD 波形分析.",
+      "demo_dir": "demos/ep08_debugging",
+      "prerequisites": [
+        1,
+        2
+      ],
+      "bilibili": "# 调试: qis_debugger 与 GDB 插件 | QIS 教学系列 EP08\n\n学会调试 QIS 程序. 实战: 单步跟踪 + GDB 集成 + VCD 波形分析.\n\n## 章节\n00:00 开场\n00:30 前置: 第1, 2集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep08_debugging\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep08_*/\n\n## Tags\n#QIS #调试 #qis_debugger #qis_gdb #VCD #GTKWave\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# Debugging: qis_debugger and GDB Plugin | QIS Tutorial Series EP08\n\n学会调试 QIS 程序. 实战: 单步跟踪 + GDB 集成 + VCD 波形分析.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep08_debugging\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 调试, qis_debugger, qis_gdb, VCD, GTKWave\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP08 开场"
+        },
+        {
+          "time": "04:24",
+          "title": "前置知识"
+        },
+        {
+          "time": "08:48",
+          "title": "核心内容"
+        },
+        {
+          "time": "13:12",
+          "title": "实战演示"
+        },
+        {
+          "time": "17:36",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 9,
+      "title_zh": "性能: qis_perf 分析器实战",
+      "title_en": "Performance: qis_perf Analyzer in Action",
+      "duration_min": 25,
+      "difficulty": 3,
+      "tags": [
+        "QIS",
+        "性能分析",
+        "qis_perf",
+        "IPC",
+        "热点",
+        "基线对比"
+      ],
+      "thumbnail": "ep09_perf.png",
+      "summary": "掌握 qis_perf 性能分析工具. 实战: 跑 LLM 推理, 解读 IPC/停顿/热点, 多基线对比, 优化 23%.",
+      "demo_dir": "demos/ep09_perf",
+      "prerequisites": [
+        8
+      ],
+      "bilibili": "# 性能: qis_perf 分析器实战 | QIS 教学系列 EP09\n\n掌握 qis_perf 性能分析工具. 实战: 跑 LLM 推理, 解读 IPC/停顿/热点, 多基线对比, 优化 23%.\n\n## 章节\n00:00 开场\n00:30 前置: 第8集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep09_perf\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep09_*/\n\n## Tags\n#QIS #性能分析 #qis_perf #IPC #热点 #基线对比\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# Performance: qis_perf Analyzer in Action | QIS Tutorial Series EP09\n\n掌握 qis_perf 性能分析工具. 实战: 跑 LLM 推理, 解读 IPC/停顿/热点, 多基线对比, 优化 23%.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep09_perf\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 性能分析, qis_perf, IPC, 热点, 基线对比\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP09 开场"
+        },
+        {
+          "time": "05:00",
+          "title": "前置知识"
+        },
+        {
+          "time": "10:00",
+          "title": "核心内容"
+        },
+        {
+          "time": "15:00",
+          "title": "实战演示"
+        },
+        {
+          "time": "20:00",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 10,
+      "title_zh": "形式化验证: 18 条指令的 Coq 证明",
+      "title_en": "Formal Verification: Coq Proofs for 18 Instructions",
+      "duration_min": 20,
+      "difficulty": 4,
+      "tags": [
+        "QIS",
+        "形式化验证",
+        "Coq",
+        "Isabelle",
+        "QWT_preserves_psi",
+        "PC_monotonic"
+      ],
+      "thumbnail": "ep10_formal.png",
+      "summary": "理解如何用 Coq 形式化验证 QIS 指令. 关键定理: QWT_preserves_psi, WNORM_magnitude, PC_monotonic.",
+      "demo_dir": "demos/ep10_formal",
+      "prerequisites": [
+        2
+      ],
+      "bilibili": "# 形式化验证: 18 条指令的 Coq 证明 | QIS 教学系列 EP10\n\n理解如何用 Coq 形式化验证 QIS 指令. 关键定理: QWT_preserves_psi, WNORM_magnitude, PC_monotonic.\n\n## 章节\n00:00 开场\n00:30 前置: 第2集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep10_formal\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep10_*/\n\n## Tags\n#QIS #形式化验证 #Coq #Isabelle #QWT_preserves_psi #PC_monotonic\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# Formal Verification: Coq Proofs for 18 Instructions | QIS Tutorial Series EP10\n\n理解如何用 Coq 形式化验证 QIS 指令. 关键定理: QWT_preserves_psi, WNORM_magnitude, PC_monotonic.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep10_formal\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, 形式化验证, Coq, Isabelle, QWT_preserves_psi, PC_monotonic\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP10 开场"
+        },
+        {
+          "time": "04:00",
+          "title": "前置知识"
+        },
+        {
+          "time": "08:00",
+          "title": "核心内容"
+        },
+        {
+          "time": "12:00",
+          "title": "实战演示"
+        },
+        {
+          "time": "16:00",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 11,
+      "title_zh": "LLVM 后端: -march=rv64ixqiswave",
+      "title_en": "LLVM Backend: -march=rv64ixqiswave",
+      "duration_min": 18,
+      "difficulty": 3,
+      "tags": [
+        "QIS",
+        "LLVM",
+        "TableGen",
+        "RISC-V",
+        "Xqiswave",
+        "后端"
+      ],
+      "thumbnail": "ep11_llvm.png",
+      "summary": "理解 LLVM 后端集成方式. TableGen 指令定义, RISCVSubtarget hook, Python 发射器.",
+      "demo_dir": "demos/ep11_llvm",
+      "prerequisites": [
+        2,
+        3
+      ],
+      "bilibili": "# LLVM 后端: -march=rv64ixqiswave | QIS 教学系列 EP11\n\n理解 LLVM 后端集成方式. TableGen 指令定义, RISCVSubtarget hook, Python 发射器.\n\n## 章节\n00:00 开场\n00:30 前置: 第2, 3集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep11_llvm\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep11_*/\n\n## Tags\n#QIS #LLVM #TableGen #RISC-V #Xqiswave #后端\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# LLVM Backend: -march=rv64ixqiswave | QIS Tutorial Series EP11\n\n理解 LLVM 后端集成方式. TableGen 指令定义, RISCVSubtarget hook, Python 发射器.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep11_llvm\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, LLVM, TableGen, RISC-V, Xqiswave, 后端\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP11 开场"
+        },
+        {
+          "time": "03:36",
+          "title": "前置知识"
+        },
+        {
+          "time": "07:12",
+          "title": "核心内容"
+        },
+        {
+          "time": "10:48",
+          "title": "实战演示"
+        },
+        {
+          "time": "14:24",
+          "title": "总结预告"
+        }
+      ]
+    },
+    {
+      "ep": 12,
+      "title_zh": "GCC 后端与 peephole 优化",
+      "title_en": "GCC Backend and Peephole Optimization",
+      "duration_min": 16,
+      "difficulty": 3,
+      "tags": [
+        "QIS",
+        "GCC",
+        "peephole",
+        "机器描述",
+        ".md",
+        "RTL"
+      ],
+      "thumbnail": "ep12_gcc.png",
+      "summary": "理解 GCC 后端 + peephole 优化. 机器描述文件 + mul+add → MAC 优化案例.",
+      "demo_dir": "demos/ep12_gcc",
+      "prerequisites": [
+        2,
+        3,
+        11
+      ],
+      "bilibili": "# GCC 后端与 peephole 优化 | QIS 教学系列 EP12\n\n理解 GCC 后端 + peephole 优化. 机器描述文件 + mul+add → MAC 优化案例.\n\n## 章节\n00:00 开场\n00:30 前置: 第2, 3, 11集\n01:00 内容开始\n\n## 配套资源\n- 仓库: https://github.com/weavesummer/WeaveSummer\n- 演示脚本: demos/ep12_gcc\n- 规范文档: qis_spec/QIS-1_v1.0_spec.md\n- 视频脚本: qis_videos/demos/ep12_*/\n\n## Tags\n#QIS #GCC #peephole #机器描述 #.md #RTL\n\n## 订阅\n- 每周三、周日 18:00 更新\n- 三连支持 (点赞/投币/收藏)\n- 评论区提问, 优先回复\n\n#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证",
+      "youtube": "# GCC Backend and Peephole Optimization | QIS Tutorial Series EP12\n\n理解 GCC 后端 + peephole 优化. 机器描述文件 + mul+add → MAC 优化案例.\n\n## Chapters\n00:00 Introduction\n00:30 Prerequisites\n01:00 Main content\n\n## Resources\n- Repo: https://github.com/weavesummer/WeaveSummer\n- Demo: demos/ep12_gcc\n- Spec: qis_spec/QIS-1_v1.0_spec.md\n\n## Tags\nQIS, GCC, peephole, 机器描述, .md, RTL\n\n## Subscribe\n- New episodes every Wed/Sun 18:00 (CST)\n- Like/Subscribe/Comment\n\n#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV",
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "EP12 开场"
+        },
+        {
+          "time": "03:12",
+          "title": "前置知识"
+        },
+        {
+          "time": "06:24",
+          "title": "核心内容"
+        },
+        {
+          "time": "09:36",
+          "title": "实战演示"
+        },
+        {
+          "time": "12:48",
+          "title": "总结预告"
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "ep": 1,
+      "title": "什么是 QIS: 量子-波统一指令集",
+      "duration_min": 18,
+      "bilibili_date": "2026-07-01",
+      "youtube_date": "2026-07-08",
+      "bilibili_status": "📝 已剪辑"
+    },
+    {
+      "ep": 2,
+      "title": "18 条核心指令详解",
+      "duration_min": 22,
+      "bilibili_date": "2026-07-04",
+      "youtube_date": "2026-07-11",
+      "bilibili_status": "📝 已剪辑"
+    },
+    {
+      "ep": 3,
+      "title": "5 阶段编译流水线",
+      "duration_min": 20,
+      "bilibili_date": "2026-07-08",
+      "youtube_date": "2026-07-15",
+      "bilibili_status": "📝 已剪辑"
+    },
+    {
+      "ep": 4,
+      "title": "Wave Domain 编程模型",
+      "duration_min": 16,
+      "bilibili_date": "2026-07-11",
+      "youtube_date": "2026-07-18",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 5,
+      "title": "复数寄存器 PSI 实战",
+      "duration_min": 18,
+      "bilibili_date": "2026-07-15",
+      "youtube_date": "2026-07-22",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 6,
+      "title": "MoE 路由与 MRT 指令",
+      "duration_min": 15,
+      "bilibili_date": "2026-07-18",
+      "youtube_date": "2026-07-25",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 7,
+      "title": "BARRIER 同步与多 PCU",
+      "duration_min": 20,
+      "bilibili_date": "2026-07-22",
+      "youtube_date": "2026-07-29",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 8,
+      "title": "调试: qis_debugger 与 GDB 插件",
+      "duration_min": 22,
+      "bilibili_date": "2026-07-25",
+      "youtube_date": "2026-08-01",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 9,
+      "title": "性能: qis_perf 分析器实战",
+      "duration_min": 25,
+      "bilibili_date": "2026-07-29",
+      "youtube_date": "2026-08-05",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 10,
+      "title": "形式化验证: 18 条指令的 Coq 证明",
+      "duration_min": 20,
+      "bilibili_date": "2026-08-01",
+      "youtube_date": "2026-08-08",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 11,
+      "title": "LLVM 后端: -march=rv64ixqiswave",
+      "duration_min": 18,
+      "bilibili_date": "2026-08-05",
+      "youtube_date": "2026-08-12",
+      "bilibili_status": "🎬 待录制"
+    },
+    {
+      "ep": 12,
+      "title": "GCC 后端与 peephole 优化",
+      "duration_min": 16,
+      "bilibili_date": "2026-08-08",
+      "youtube_date": "2026-08-15",
+      "bilibili_status": "🎬 待录制"
+    }
+  ]
+}

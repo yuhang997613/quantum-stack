@@ -1,0 +1,22 @@
+# Formal Verification: Coq Proofs for 18 Instructions | QIS Tutorial Series EP10
+
+理解如何用 Coq 形式化验证 QIS 指令. 关键定理: QWT_preserves_psi, WNORM_magnitude, PC_monotonic.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep10_formal
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, 形式化验证, Coq, Isabelle, QWT_preserves_psi, PC_monotonic
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

@@ -1,0 +1,710 @@
+{
+ "repo": "quantum-stack",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-25T00:48:24+0800",
+ "file_count": 100,
+ "total_bytes": 472059,
+ "files": [
+  {
+   "path": "publish_videos.py",
+   "source_path": "publish_videos.py",
+   "size": 18839,
+   "source_sha256": "d6ff1f5803cc022d6467c3c205ec2fd66cf9a6c61d41b8fb9c59caff6288f5c6",
+   "sha256": "d6ff1f5803cc022d6467c3c205ec2fd66cf9a6c61d41b8fb9c59caff6288f5c6"
+  },
+  {
+   "path": "qis_videos/README.md",
+   "source_path": "qis_videos/README.md",
+   "size": 12553,
+   "source_sha256": "5b5fc034ad28e916d32fdbb7e3eb7438c959e06ed53a6ff4ddfee5d5d3bcf0fe",
+   "sha256": "5b5fc034ad28e916d32fdbb7e3eb7438c959e06ed53a6ff4ddfee5d5d3bcf0fe"
+  },
+  {
+   "path": "qis_videos/demos/ep01_hello_qis/README.md",
+   "source_path": "qis_videos/demos/ep01_hello_qis/README.md",
+   "size": 1705,
+   "source_sha256": "871dc3a5bdabac813c8abc127d02c2576ddd5f4877cb75d6a1889b0edd688125",
+   "sha256": "871dc3a5bdabac813c8abc127d02c2576ddd5f4877cb75d6a1889b0edd688125"
+  },
+  {
+   "path": "qis_videos/demos/ep02_18_instructions/README.md",
+   "source_path": "qis_videos/demos/ep02_18_instructions/README.md",
+   "size": 1911,
+   "source_sha256": "28946158c9b1bbd735893c05eb51d5a9d890131626230ca741b695d6d3d15b11",
+   "sha256": "28946158c9b1bbd735893c05eb51d5a9d890131626230ca741b695d6d3d15b11"
+  },
+  {
+   "path": "qis_videos/demos/ep03_compile_pipeline/README.md",
+   "source_path": "qis_videos/demos/ep03_compile_pipeline/README.md",
+   "size": 1272,
+   "source_sha256": "6134bbcd09a0192f6c546224ce506531557a6dff423701d15378d1ae5b1e3dd6",
+   "sha256": "6134bbcd09a0192f6c546224ce506531557a6dff423701d15378d1ae5b1e3dd6"
+  },
+  {
+   "path": "qis_videos/demos/ep04_wave_domain/README.md",
+   "source_path": "qis_videos/demos/ep04_wave_domain/README.md",
+   "size": 1960,
+   "source_sha256": "509cb41b5472d78fef45a552c1687a8c5b00cd48109236b7931bf516eb2249af",
+   "sha256": "509cb41b5472d78fef45a552c1687a8c5b00cd48109236b7931bf516eb2249af"
+  },
+  {
+   "path": "qis_videos/demos/ep05_psi/README.md",
+   "source_path": "qis_videos/demos/ep05_psi/README.md",
+   "size": 1770,
+   "source_sha256": "8a603a20d3ce7387e09dbc7257cb5be9039287aefe0383f2656b8a1fbb788284",
+   "sha256": "8a603a20d3ce7387e09dbc7257cb5be9039287aefe0383f2656b8a1fbb788284"
+  },
+  {
+   "path": "qis_videos/demos/ep06_moe/README.md",
+   "source_path": "qis_videos/demos/ep06_moe/README.md",
+   "size": 1819,
+   "source_sha256": "996e5885b6ad24190b69c2cd82e320b966865bfaa4106b374a5c1da51878aafc",
+   "sha256": "996e5885b6ad24190b69c2cd82e320b966865bfaa4106b374a5c1da51878aafc"
+  },
+  {
+   "path": "qis_videos/demos/ep07_barrier/README.md",
+   "source_path": "qis_videos/demos/ep07_barrier/README.md",
+   "size": 1513,
+   "source_sha256": "3ab5656163913e5f6c61c612c4b7f6e8260f1753ac724161b80b36677fb6177a",
+   "sha256": "3ab5656163913e5f6c61c612c4b7f6e8260f1753ac724161b80b36677fb6177a"
+  },
+  {
+   "path": "qis_videos/demos/ep08_debugging/README.md",
+   "source_path": "qis_videos/demos/ep08_debugging/README.md",
+   "size": 2774,
+   "source_sha256": "717572b701ec33921d8cea95f092f908db6e7efee99d8d41273d229c7ca2376d",
+   "sha256": "717572b701ec33921d8cea95f092f908db6e7efee99d8d41273d229c7ca2376d"
+  },
+  {
+   "path": "qis_videos/demos/ep09_perf/README.md",
+   "source_path": "qis_videos/demos/ep09_perf/README.md",
+   "size": 3051,
+   "source_sha256": "807221ff17bbd177448e347afe3da6de71a2ce2e4362d2586a0165e8e73738b5",
+   "sha256": "807221ff17bbd177448e347afe3da6de71a2ce2e4362d2586a0165e8e73738b5"
+  },
+  {
+   "path": "qis_videos/demos/ep10_formal/README.md",
+   "source_path": "qis_videos/demos/ep10_formal/README.md",
+   "size": 3518,
+   "source_sha256": "8943661d3910dc53248336fe8cb6a5c9da86732d2283ffe81aea4eef3835f0b3",
+   "sha256": "8943661d3910dc53248336fe8cb6a5c9da86732d2283ffe81aea4eef3835f0b3"
+  },
+  {
+   "path": "qis_videos/demos/ep11_llvm/README.md",
+   "source_path": "qis_videos/demos/ep11_llvm/README.md",
+   "size": 3280,
+   "source_sha256": "c76be0b2ef12c4ec2358d78803e272b45a5420620c8a861c537133d2bf325412",
+   "sha256": "c76be0b2ef12c4ec2358d78803e272b45a5420620c8a861c537133d2bf325412"
+  },
+  {
+   "path": "qis_videos/demos/ep12_gcc/README.md",
+   "source_path": "qis_videos/demos/ep12_gcc/README.md",
+   "size": 3966,
+   "source_sha256": "c638e84993e79a85692e195d0b7fee86eb7b5e2e5799adf422f02aae06f97fb1",
+   "sha256": "c638e84993e79a85692e195d0b7fee86eb7b5e2e5799adf422f02aae06f97fb1"
+  },
+  {
+   "path": "qis_videos/publish/all_episodes.json",
+   "source_path": "qis_videos/publish/all_episodes.json",
+   "size": 30791,
+   "source_sha256": "db37d5e52343483ec263477ca6a3157f07083c6ab7dc7182a9859a9094e681a8",
+   "sha256": "e7355429e4c58c600a045e40c202efe7ed3059d2c05d2789e0fd07ba5cd35e66"
+  },
+  {
+   "path": "qis_videos/publish/index.md",
+   "source_path": "qis_videos/publish/index.md",
+   "size": 2588,
+   "source_sha256": "0e5106cdce0fb77c16c57935b0a185579c8310ea7500ebe2761e8259fe50d89c",
+   "sha256": "619e7e743dcddaa38c9a54f5866239d4fa1542a4c420d5f8eb1c49dcdb3fe30c"
+  },
+  {
+   "path": "qis_videos/publish/publish_checklist.md",
+   "source_path": "qis_videos/publish/publish_checklist.md",
+   "size": 1182,
+   "source_sha256": "a557664acf828a957153879fc30847dcf1a6c7c462a9b1a592d46c3d5e742d99",
+   "sha256": "e9170a3e06d8fa3f5f1088354dec832b1866238824e864316f2a0b8b4b74f5fe"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep01_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep01_meta.txt",
+   "size": 755,
+   "source_sha256": "350fff83c0344ff5bdf1279b1b84a83b8fe7b65b2785137bcd1e7cae9d2c392f",
+   "sha256": "951193368b22bc593e9388f49373cdf843d6df0a70b2f5ab327732721cceba9a"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep02_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep02_meta.txt",
+   "size": 672,
+   "source_sha256": "5fcc0ad505260de46f41c53eca34a4e5fe26df26aeef8f51a39559ee2d4a269b",
+   "sha256": "1b14e0a27e1c90a2e468a53f4ebe50721507776fdac94f9406b5b83ba95fc2b6"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep03_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep03_meta.txt",
+   "size": 695,
+   "source_sha256": "0c3f117b477cee917bd964527e59659469285916282f327aabdd3eb5d9cf9f0b",
+   "sha256": "189c73988d25dd4041e831678cd92e885153e6802e2a615c4ec76d206b9c91a6"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep04_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep04_meta.txt",
+   "size": 687,
+   "source_sha256": "4c83f65adedda408a857d0cd316cedbd9738cb7e5c6558032953ca9cddefab9e",
+   "sha256": "75c385b745a95e6ec9082c53a6ddf5b77b4cf03ae830349522e4c41833face22"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep05_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep05_meta.txt",
+   "size": 652,
+   "source_sha256": "cfd50af3f0b6fd7d60d65a570d72e75cc22223c14a2f0c0e8137668772bc81ba",
+   "sha256": "7b4ca36a037c87f406172dbbb5b7e52fe6027db3cef06b8bcc32828fd1f6e520"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep06_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep06_meta.txt",
+   "size": 622,
+   "source_sha256": "114b6b153f24baa144d261fff8d5b01a7a2b73eea17353f15239005c2f9bda08",
+   "sha256": "577cc8f7f2d4d135bf291ef2bd59b7a90a5e5a9475f5148d48e584e1fb090c41"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep07_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep07_meta.txt",
+   "size": 648,
+   "source_sha256": "72b4824bdc3d5e8ffd052fa15cc25d88d1d1ec47c5589c602124dd3072392959",
+   "sha256": "3e894985eee25ca8ae6972405b458b6ec45005873064e685913602cee529fb97"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep08_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep08_meta.txt",
+   "size": 653,
+   "source_sha256": "a4cf9fc1fdffbf2f539ad4f4d726f8706662b09b4266cb69edcb8e537e0f86f9",
+   "sha256": "039f90faddd2ba4621d70c8daee830a96ef27b2d8621410b455dce206292f81d"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep09_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep09_meta.txt",
+   "size": 684,
+   "source_sha256": "61b1725f50b5b2788ab288770b0c777bc149d8b39a6233a113e20fb933465431",
+   "sha256": "da73d1dec394874e44ef3d3053d6b80ad30d551b2d594b4a0a1658e0e1592c5e"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep10_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep10_meta.txt",
+   "size": 708,
+   "source_sha256": "f0f5e596e03f51e66d61fd020d7bd25afea97f3a548b58853271c43cb663221f",
+   "sha256": "95a2bb84801b5661c06664332a3eed66f0d7c1eaa60e2318a367e1625cf2bdfe"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep11_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep11_meta.txt",
+   "size": 658,
+   "source_sha256": "4ab46a4990e855c1908c1044428bb7438a4c24e4bbb7be857ea52b02d69cd125",
+   "sha256": "7c17395ba127db0398c0f0e6ec32fe241dcb9af2dbfae6a10982c10b10dc55be"
+  },
+  {
+   "path": "qis_videos/publish/bilibili/ep12_meta.txt",
+   "source_path": "qis_videos/publish/bilibili/ep12_meta.txt",
+   "size": 648,
+   "source_sha256": "2215bcfa06b6740d7e3c6e52fc27d787a85a305d4ab474b8efe90aee6067bcce",
+   "sha256": "23c014c05e50079066c4d4a65776f4abc16f0f5322d29eca196a0fb5e885cd30"
+  },
+  {
+   "path": "qis_videos/publish/schedule/publish_schedule.md",
+   "source_path": "qis_videos/publish/schedule/publish_schedule.md",
+   "size": 1375,
+   "source_sha256": "384a0c1369df48d91cd0d3f887170f0d75cf8379fdb56555454395a1701e8329",
+   "sha256": "8ff6c851fa504f676b96acb27a6cc1b391adc5ab5ee5b587dbe9bb511d38902e"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep01_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep01_chapters.txt",
+   "size": 94,
+   "source_sha256": "5fbaad73ab73d1fcb27cba4f61041353b372fd8a75a58027941ecb673bc685d8",
+   "sha256": "c362f968793c15bcbddec9e76ab7b6cd6e5f9a92f324b5b59cb75baed26c9e25"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep01_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep01_meta.txt",
+   "size": 653,
+   "source_sha256": "f9aecb9b09c1d64eba5600f674fdfdf4df8e49e73bb4bf7290fcfadea3cd8c07",
+   "sha256": "2955471737c93e9d40490400b07022e30ba4184bcfc028977a4b5810834f9986"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep02_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep02_chapters.txt",
+   "size": 94,
+   "source_sha256": "04b01dcf07365511e90c0f44dcb988af6391f90ce1b9381f4cbd2309aee7acbb",
+   "sha256": "72f16dad9dbaa6841560f14a62c8444321f90d9713c5946ae6577686fb166333"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep02_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep02_meta.txt",
+   "size": 573,
+   "source_sha256": "70eab4a1a54ce09e5ba5c978160c68b583a72f8604c8889cb880fb6f2f6ff2c2",
+   "sha256": "0aad288e52e1a4d73aa519b3b6dacee44868d28d5454664a0c4cf6212c8868ba"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep03_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep03_chapters.txt",
+   "size": 94,
+   "source_sha256": "3c07f5ea4ce3dc7a6cfc9e4109c1cf96828c198056134a3993504d318b7d7f2a",
+   "sha256": "11740cf2a482ddad1fbfeecc429a481dc52ab7c224ec52e220b64e4291d026d2"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep03_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep03_meta.txt",
+   "size": 592,
+   "source_sha256": "0eae6ff9ce1ab7d3c5d1aa86bbd1988421617e869d2307cdf076df3590e9b7b3",
+   "sha256": "26c89d19b74cbea4c588a03707eba98f10e2703741474a036e27d21d19678616"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep04_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep04_chapters.txt",
+   "size": 94,
+   "source_sha256": "626e703c5f40b7cc644c4e04db6110450b93231d9ebe9cfb348c5e957e11c692",
+   "sha256": "2c3d605996d403c2f1b0171d59d88f7c4aa53fd05b135d45656bcfcd71472b65"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep04_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep04_meta.txt",
+   "size": 587,
+   "source_sha256": "a3aa36c1920cca76107c1b97323e77b13d8f91f2baab51aa711a6ab71573fbd8",
+   "sha256": "b0025f7567947abcdcd090a8e18a36bb256dc733c30f8d62079fed4ab04c1280"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep05_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep05_chapters.txt",
+   "size": 94,
+   "source_sha256": "aa0126f92e3b1df3732bf1c450ae229e2d28e15fa38cea0450747f9718e374b9",
+   "sha256": "be00ef7befb223eb40dcf8172c8dc41d2b7f405068cd983c9a72e4a12422468a"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep05_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep05_meta.txt",
+   "size": 551,
+   "source_sha256": "49c5c8cde9a7eb9c00b887082e1d620cc2da7c750f3ccdb470b969641f070bb9",
+   "sha256": "33f81ca058f432d01b1ebfda94adbc3c9e2fcde9ac09ab2d410be5f8e0d8e900"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep06_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep06_chapters.txt",
+   "size": 94,
+   "source_sha256": "b3f382d03c5ee7a8973dfc7534210fd157585b8c3bdfbf0dd3f7cea7adc0c155",
+   "sha256": "91b97efa6682258285d1924ea8da93f7a340242f66e9f5401dfc9a84d6b18968"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep06_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep06_meta.txt",
+   "size": 521,
+   "source_sha256": "9f47258b00bcf08d797b882ad1e4893cc04f12b941942b785b046f55104e5d70",
+   "sha256": "c1fef239ac846cb95f82d5fcce5edc306ba66c1b55e84f1c7dcda19cc698e8cf"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep07_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep07_chapters.txt",
+   "size": 94,
+   "source_sha256": "e2f76f3932fa889a87016df8cdea785b5507f7b3dfe387a674f126e206acffa6",
+   "sha256": "9cab9dd74ad62faf614061a209cf5b36f1d1aa6b8bc541ce5ddede26d9cfca85"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep07_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep07_meta.txt",
+   "size": 542,
+   "source_sha256": "b1f1d9f3babc7fde420c4c33293bf8418180b9303e24027e6ecdf4bd4e25365a",
+   "sha256": "2a456180e5a2f6ac810e298020b19e02a0ceed0990220a99bcd0e62a2d411052"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep08_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep08_chapters.txt",
+   "size": 94,
+   "source_sha256": "3f09f53ae16b870a6f5e877f8b04b56effcb69b56efe8bd34be0d83edca28c5f",
+   "sha256": "3fd073ec3250396b68985ea0d68a7d186c75c92b7d1f94c9c0eb4dd9bb87bee4"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep08_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep08_meta.txt",
+   "size": 548,
+   "source_sha256": "e235d7eb90c927388eb40e4bd427d1eeed47e541596284b6be8de7ff15834f93",
+   "sha256": "fff9bfef60d3b7e348b00daaf3a201d77b0968011296bea375e8df0d7082585b"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep09_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep09_chapters.txt",
+   "size": 94,
+   "source_sha256": "1c4dad2992c8f5c8088dde4eb2e9914c0c86d40eecbf761b568500ce936d3a4a",
+   "sha256": "6a4a6ac22a88a092e9aaa5a6819e932a831918a8985376192e1b0d581caea355"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep09_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep09_meta.txt",
+   "size": 587,
+   "source_sha256": "91efca2f7ea48051b06fad7001011928ef828142668ec96d44143d5b9874bbd3",
+   "sha256": "e920eb7ff6dbf81bce6bca876878ca471fad905c915d9282e127d97a1cb076ba"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep10_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep10_chapters.txt",
+   "size": 94,
+   "source_sha256": "26ed43253dcb21257c9b9115ea2cc8237e421c7cdd07caa08f5aeef70388383d",
+   "sha256": "8b3678efb8715a6149fbab7e4ecfa65b40988a07cc4a40a4cd3e3c127d4f7674"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep10_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep10_meta.txt",
+   "size": 611,
+   "source_sha256": "6e497eef943168e40206174ac16dc7f09d260ddf55c5d9ec72ff64bdb777077a",
+   "sha256": "ae46b848de85a5c81175a4a3d83ad83d3f00d3e676a783d56a6fbf9bb02518d0"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep11_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep11_chapters.txt",
+   "size": 94,
+   "source_sha256": "6d23d90fd61168976e6fbed11836f1195c986332fe01fbce4bd74f2b0dd56b4d",
+   "sha256": "7f2aa71b34ec8460c8930377453f8114be81bd38facff5465feeafb678233eea"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep11_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep11_meta.txt",
+   "size": 551,
+   "source_sha256": "01c1f6f78b4b36356d73eed0019e4f58160b66bd531ddad1f494f173b20b20ca",
+   "sha256": "7397f0c456f1383d69435afc344311b44aad2a103fe7ee3491c421f0f673290b"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep12_chapters.txt",
+   "source_path": "qis_videos/publish/youtube/ep12_chapters.txt",
+   "size": 94,
+   "source_sha256": "3f955ffb2d82e1257cc321830be0ed1482754f979add2a363a9b99cd4b194418",
+   "sha256": "612893e2edbff1c750676a2a53863ff86bbd7576a44af19177d81632f1e44aed"
+  },
+  {
+   "path": "qis_videos/publish/youtube/ep12_meta.txt",
+   "source_path": "qis_videos/publish/youtube/ep12_meta.txt",
+   "size": 544,
+   "source_sha256": "c3441e151b91ef816d9f4bd87edf24a8942fe689f8043c9b11ba0d7da5f09cbc",
+   "sha256": "859236c9f5c0d3ef496ad033e189c6a045805a12d4be97d0446f5f05d07a0d95"
+  },
+  {
+   "path": "qis_virt_lab/circuits.py",
+   "source_path": "qis_virt_lab/circuits.py",
+   "size": 5641,
+   "source_sha256": "8b610127b27324a083ecc6aa621d6a9f5554744a84f6c5b837e66d8718e9802b",
+   "sha256": "8b610127b27324a083ecc6aa621d6a9f5554744a84f6c5b837e66d8718e9802b"
+  },
+  {
+   "path": "qis_virt_lab/encodelab.py",
+   "source_path": "qis_virt_lab/encodelab.py",
+   "size": 4388,
+   "source_sha256": "7a9f3a51c1b4aa28ba750fb0636bd6deadc619fd7470c4f74f44362e3e2fd288",
+   "sha256": "7a9f3a51c1b4aa28ba750fb0636bd6deadc619fd7470c4f74f44362e3e2fd288"
+  },
+  {
+   "path": "qis_virt_lab/lab_results.json",
+   "source_path": "qis_virt_lab/lab_results.json",
+   "size": 12311,
+   "source_sha256": "0349f8926e461359c6dd71c1d8bfdb3210e6e0775daf31e8b1ba878f4014ec6b",
+   "sha256": "0fa8a34e579f1e8368c65a916390a3411f9bde2df3ba72cc744418bcbf7d416a"
+  },
+  {
+   "path": "qis_virt_lab/qbase.py",
+   "source_path": "qis_virt_lab/qbase.py",
+   "size": 3675,
+   "source_sha256": "6a4ad61ea8ac44fbf187e884a2701b3d91b71bf6719a31978fb895c19037c4c8",
+   "sha256": "6a4ad61ea8ac44fbf187e884a2701b3d91b71bf6719a31978fb895c19037c4c8"
+  },
+  {
+   "path": "qis_virt_lab/qchain.py",
+   "source_path": "qis_virt_lab/qchain.py",
+   "size": 10283,
+   "source_sha256": "aa38ae81c30b58aecad9cbeda94a8064dc8a8ba8f4124802b28e049bb0b8f829",
+   "sha256": "aa38ae81c30b58aecad9cbeda94a8064dc8a8ba8f4124802b28e049bb0b8f829"
+  },
+  {
+   "path": "qis_virt_lab/README.md",
+   "source_path": "qis_virt_lab/README.md",
+   "size": 5141,
+   "source_sha256": "4632e5d38e65289ac2dafe52792056db761077b0d28f4056b0fc4bfc92e4d8be",
+   "sha256": "4632e5d38e65289ac2dafe52792056db761077b0d28f4056b0fc4bfc92e4d8be"
+  },
+  {
+   "path": "qis_virt_lab/run_lab.py",
+   "source_path": "qis_virt_lab/run_lab.py",
+   "size": 9819,
+   "source_sha256": "f90084f78c586c82bda729ee164113ec823aac0e5e196980aac86e8819063332",
+   "sha256": "f90084f78c586c82bda729ee164113ec823aac0e5e196980aac86e8819063332"
+  },
+  {
+   "path": "qis_virt_lab/tb_cru_prog.v",
+   "source_path": "qis_virt_lab/tb_cru_prog.v",
+   "size": 5975,
+   "source_sha256": "d4a4cb0d3be23a2e2a5540b506dff6b8213f17283340e3674b7f7594feb28bda",
+   "sha256": "d4a4cb0d3be23a2e2a5540b506dff6b8213f17283340e3674b7f7594feb28bda"
+  },
+  {
+   "path": "qis_virt_lab/truecore.py",
+   "source_path": "qis_virt_lab/truecore.py",
+   "size": 7750,
+   "source_sha256": "a819d6ed5cf90573cadb5d52cd544072343de18a27cc57cec1d38dfe11d7a9cb",
+   "sha256": "a819d6ed5cf90573cadb5d52cd544072343de18a27cc57cec1d38dfe11d7a9cb"
+  },
+  {
+   "path": "quantum_base/algorithms.py",
+   "source_path": "quantum_base/algorithms.py",
+   "size": 14691,
+   "source_sha256": "819adcb385a8fdedfe25a5e5ade3d0c3ef047de8c6796e3351ac92c6c4775fff",
+   "sha256": "819adcb385a8fdedfe25a5e5ade3d0c3ef047de8c6796e3351ac92c6c4775fff"
+  },
+  {
+   "path": "quantum_base/channel.py",
+   "source_path": "quantum_base/channel.py",
+   "size": 6797,
+   "source_sha256": "6e9ad5580e7150350d0b013e58db977bcedc232b0eedc7fefda615a696d02c40",
+   "sha256": "6e9ad5580e7150350d0b013e58db977bcedc232b0eedc7fefda615a696d02c40"
+  },
+  {
+   "path": "quantum_base/circuit.py",
+   "source_path": "quantum_base/circuit.py",
+   "size": 7578,
+   "source_sha256": "a85420718034c02b4b799045f4dd00102fb4a78a806bfd0f006b3caf505f59bf",
+   "sha256": "a85420718034c02b4b799045f4dd00102fb4a78a806bfd0f006b3caf505f59bf"
+  },
+  {
+   "path": "quantum_base/density.py",
+   "source_path": "quantum_base/density.py",
+   "size": 5943,
+   "source_sha256": "cbc0be331004565076d8ac35f3a0707e050183f1416e54fd533ebd96a7ec77a5",
+   "sha256": "cbc0be331004565076d8ac35f3a0707e050183f1416e54fd533ebd96a7ec77a5"
+  },
+  {
+   "path": "quantum_base/entanglement.py",
+   "source_path": "quantum_base/entanglement.py",
+   "size": 4658,
+   "source_sha256": "6ed5d0364315b6b86a36e2fd9277021374b8d405bfc4bf8560cf69a78a3de3b7",
+   "sha256": "6ed5d0364315b6b86a36e2fd9277021374b8d405bfc4bf8560cf69a78a3de3b7"
+  },
+  {
+   "path": "quantum_base/qec.py",
+   "source_path": "quantum_base/qec.py",
+   "size": 15103,
+   "source_sha256": "00d84f329f9f5638efda23710959bd726c951f0edd22062e16526cbf5f2a6030",
+   "sha256": "00d84f329f9f5638efda23710959bd726c951f0edd22062e16526cbf5f2a6030"
+  },
+  {
+   "path": "quantum_base/qkd.py",
+   "source_path": "quantum_base/qkd.py",
+   "size": 3661,
+   "source_sha256": "1e44a3e88af41cce89e557277b7a40f1644c0b78561e9defc4618e8a2e41cfcd",
+   "sha256": "1e44a3e88af41cce89e557277b7a40f1644c0b78561e9defc4618e8a2e41cfcd"
+  },
+  {
+   "path": "quantum_base/README.md",
+   "source_path": "quantum_base/README.md",
+   "size": 1681,
+   "source_sha256": "83e324608e9f0c49283bafaad4fe603767d3534fc3264e14bdf16eaddabcef01",
+   "sha256": "83e324608e9f0c49283bafaad4fe603767d3534fc3264e14bdf16eaddabcef01"
+  },
+  {
+   "path": "quantum_base/state.py",
+   "source_path": "quantum_base/state.py",
+   "size": 12111,
+   "source_sha256": "abea4b6fec7b4c33bf104f3517fa037088cc92c774997618f2143af6f714e285",
+   "sha256": "abea4b6fec7b4c33bf104f3517fa037088cc92c774997618f2143af6f714e285"
+  },
+  {
+   "path": "quantum_base/teleport.py",
+   "source_path": "quantum_base/teleport.py",
+   "size": 1885,
+   "source_sha256": "e153e9be050febf2c843ba5c18f491e1edba383e7d36ea3015d742ca3f7ffb5e",
+   "sha256": "e153e9be050febf2c843ba5c18f491e1edba383e7d36ea3015d742ca3f7ffb5e"
+  },
+  {
+   "path": "quantum_base/verification.py",
+   "source_path": "quantum_base/verification.py",
+   "size": 1937,
+   "source_sha256": "d786e7591acf23553e953002acf5432a652c018c9e1354f6c0f577c47ea82e13",
+   "sha256": "d786e7591acf23553e953002acf5432a652c018c9e1354f6c0f577c47ea82e13"
+  },
+  {
+   "path": "quantum_base/__init__.py",
+   "source_path": "quantum_base/__init__.py",
+   "size": 1389,
+   "source_sha256": "0e6ed654ff5d2b03b3b2e27880c2f3a71572ef41b8be6a0a2553f306894986e7",
+   "sha256": "0e6ed654ff5d2b03b3b2e27880c2f3a71572ef41b8be6a0a2553f306894986e7"
+  },
+  {
+   "path": "quantum_base/examples/demo_quantum.py",
+   "source_path": "quantum_base/examples/demo_quantum.py",
+   "size": 2064,
+   "source_sha256": "037dddc2a5394a243feb9f1dfb647cbbf0ce114d52dc3d505340be2d8d2ceca7",
+   "sha256": "037dddc2a5394a243feb9f1dfb647cbbf0ce114d52dc3d505340be2d8d2ceca7"
+  },
+  {
+   "path": "quantum_base/tests/conftest.py",
+   "source_path": "quantum_base/tests/conftest.py",
+   "size": 163,
+   "source_sha256": "51d0ea121632f211d17e970e5f1703d8cf247312a2366370c3b96a3b2aee0d55",
+   "sha256": "51d0ea121632f211d17e970e5f1703d8cf247312a2366370c3b96a3b2aee0d55"
+  },
+  {
+   "path": "quantum_base/tests/cross_validate_qiskit.py",
+   "source_path": "quantum_base/tests/cross_validate_qiskit.py",
+   "size": 3368,
+   "source_sha256": "5c2d432ff4d931b0d801075f0ff9069ea35792a329cb5417d60820c8943842bb",
+   "sha256": "5c2d432ff4d931b0d801075f0ff9069ea35792a329cb5417d60820c8943842bb"
+  },
+  {
+   "path": "quantum_base/tests/test_platform_ext.py",
+   "source_path": "quantum_base/tests/test_platform_ext.py",
+   "size": 6756,
+   "source_sha256": "877fc9e1d97026ab5dc984f9f55eb0bb9b4006bbe4ad2b0df76b78caaedca382",
+   "sha256": "877fc9e1d97026ab5dc984f9f55eb0bb9b4006bbe4ad2b0df76b78caaedca382"
+  },
+  {
+   "path": "quantum_base/tests/test_quantum_base.py",
+   "source_path": "quantum_base/tests/test_quantum_base.py",
+   "size": 14159,
+   "source_sha256": "a6f1b4bc9034af2af851f157bc2ed49266c8571e4b756c3212d56919b1fe1cd4",
+   "sha256": "a6f1b4bc9034af2af851f157bc2ed49266c8571e4b756c3212d56919b1fe1cd4"
+  },
+  {
+   "path": "quantum_comm/container.py",
+   "source_path": "quantum_comm/container.py",
+   "size": 13642,
+   "source_sha256": "acfa45b63416470701129538570e1a73e85888c65123432a16e921e6c385bac9",
+   "sha256": "acfa45b63416470701129538570e1a73e85888c65123432a16e921e6c385bac9"
+  },
+  {
+   "path": "quantum_comm/demo.py",
+   "source_path": "quantum_comm/demo.py",
+   "size": 4377,
+   "source_sha256": "425764edeafe9740a2fc07075725d0f2af675581b1641498bd360dac886ead7e",
+   "sha256": "425764edeafe9740a2fc07075725d0f2af675581b1641498bd360dac886ead7e"
+  },
+  {
+   "path": "quantum_comm/legacy_paper_crane_enhanced.py",
+   "source_path": "quantum_comm/legacy_paper_crane_enhanced.py",
+   "size": 46284,
+   "source_sha256": "7ac9d0bc1afe0b10794a83ad98428d6b6f728d883df2b44533c90a2895050f91",
+   "sha256": "7d31fea8f0885fb896df47dfb22a3acb4edafb846134d1818187d9f7ddce46e9"
+  },
+  {
+   "path": "quantum_comm/protocol.py",
+   "source_path": "quantum_comm/protocol.py",
+   "size": 10333,
+   "source_sha256": "53baa5f18310f98cc821b2802f2735163dbdbe561e0e5d75d83be2138f278235",
+   "sha256": "53baa5f18310f98cc821b2802f2735163dbdbe561e0e5d75d83be2138f278235"
+  },
+  {
+   "path": "quantum_comm/sql.py",
+   "source_path": "quantum_comm/sql.py",
+   "size": 25653,
+   "source_sha256": "71f88941d529d39c52f7172339625e3061eca894b955af44fab43411bb4ac1c4",
+   "sha256": "71f88941d529d39c52f7172339625e3061eca894b955af44fab43411bb4ac1c4"
+  },
+  {
+   "path": "quantum_comm/tx.py",
+   "source_path": "quantum_comm/tx.py",
+   "size": 9338,
+   "source_sha256": "74545dfcc98e9a36d280d6775791b5f2a8d1e4e98230184b3de072eca58a7a4a",
+   "sha256": "74545dfcc98e9a36d280d6775791b5f2a8d1e4e98230184b3de072eca58a7a4a"
+  },
+  {
+   "path": "quantum_comm/vc.py",
+   "source_path": "quantum_comm/vc.py",
+   "size": 7519,
+   "source_sha256": "573b4e7d103a50231d7a3a62f8e9451d2234e6b32c5d1c8429cefa682dd24103",
+   "sha256": "573b4e7d103a50231d7a3a62f8e9451d2234e6b32c5d1c8429cefa682dd24103"
+  },
+  {
+   "path": "quantum_comm/_helpers.py",
+   "source_path": "quantum_comm/_helpers.py",
+   "size": 4762,
+   "source_sha256": "5f0cff918e2698435f6f5fc06326542a2e67ce6514f38c0cd01326e2e76398a8",
+   "sha256": "5f0cff918e2698435f6f5fc06326542a2e67ce6514f38c0cd01326e2e76398a8"
+  },
+  {
+   "path": "quantum_comm/__init__.py",
+   "source_path": "quantum_comm/__init__.py",
+   "size": 1399,
+   "source_sha256": "29130a8c8a2ee3c9aa1feb32ef8c4edfadf307a71917c636760b8acbe5d89ea1",
+   "sha256": "29130a8c8a2ee3c9aa1feb32ef8c4edfadf307a71917c636760b8acbe5d89ea1"
+  },
+  {
+   "path": "quantum_comm/backends/queue.py",
+   "source_path": "quantum_comm/backends/queue.py",
+   "size": 3109,
+   "source_sha256": "9a1bf5ce8034c8995a936bee4b70394de47109dcaef674ba6a65bf8c0b528137",
+   "sha256": "9a1bf5ce8034c8995a936bee4b70394de47109dcaef674ba6a65bf8c0b528137"
+  },
+  {
+   "path": "quantum_comm/backends/README.md",
+   "source_path": "quantum_comm/backends/README.md",
+   "size": 1746,
+   "source_sha256": "ca1319fbc8545dc6dac8aa38150e11e2a288f59847babad91131b633b43eeb44",
+   "sha256": "ca1319fbc8545dc6dac8aa38150e11e2a288f59847babad91131b633b43eeb44"
+  },
+  {
+   "path": "quantum_comm/backends/runtime.py",
+   "source_path": "quantum_comm/backends/runtime.py",
+   "size": 5103,
+   "source_sha256": "a0a65935001cbf0d731e39c99f10954e096b1f1bb462d0892fbe749769b0d07d",
+   "sha256": "a0a65935001cbf0d731e39c99f10954e096b1f1bb462d0892fbe749769b0d07d"
+  },
+  {
+   "path": "quantum_comm/backends/storage.py",
+   "source_path": "quantum_comm/backends/storage.py",
+   "size": 6039,
+   "source_sha256": "1202b7a8d3ea10ea1df392354bdd75252e33d6995ebf438f9966c280872c38fa",
+   "sha256": "1202b7a8d3ea10ea1df392354bdd75252e33d6995ebf438f9966c280872c38fa"
+  },
+  {
+   "path": "quantum_comm/backends/__init__.py",
+   "source_path": "quantum_comm/backends/__init__.py",
+   "size": 557,
+   "source_sha256": "32d6c67a8e18f04529ea543ffa5ac8cd701530c5583287a24dc19d350210dae2",
+   "sha256": "32d6c67a8e18f04529ea543ffa5ac8cd701530c5583287a24dc19d350210dae2"
+  },
+  {
+   "path": "quantum_comm/examples/demo_backends.py",
+   "source_path": "quantum_comm/examples/demo_backends.py",
+   "size": 3105,
+   "source_sha256": "f3b12c26e8adf94edc86fd771be06f145af40f86e13bb4074bf0d9d486080aa6",
+   "sha256": "f3b12c26e8adf94edc86fd771be06f145af40f86e13bb4074bf0d9d486080aa6"
+  },
+  {
+   "path": "quantum_comm/tests/conftest.py",
+   "source_path": "quantum_comm/tests/conftest.py",
+   "size": 510,
+   "source_sha256": "ab9c221a25aac331f39110d7b8fcbcb89a85be291958f10fbd3a4cb51e53d045",
+   "sha256": "ab9c221a25aac331f39110d7b8fcbcb89a85be291958f10fbd3a4cb51e53d045"
+  },
+  {
+   "path": "quantum_comm/tests/test_backends.py",
+   "source_path": "quantum_comm/tests/test_backends.py",
+   "size": 7606,
+   "source_sha256": "10e18871f1391b0e832bc880fb1d38901d8639e385b89e51ff22d9f916b049aa",
+   "sha256": "10e18871f1391b0e832bc880fb1d38901d8639e385b89e51ff22d9f916b049aa"
+  },
+  {
+   "path": "quantum_comm/tests/test_quantum_comm.py",
+   "source_path": "quantum_comm/tests/test_quantum_comm.py",
+   "size": 25490,
+   "source_sha256": "546794aded5c1d609402cbf80cea82d51cc32cd3dcc02e9072be923d8bb80cbd",
+   "sha256": "546794aded5c1d609402cbf80cea82d51cc32cd3dcc02e9072be923d8bb80cbd"
+  },
+  {
+   "path": "tests/test_qkd_audit.py",
+   "source_path": "tests/test_qkd_audit.py",
+   "size": 2032,
+   "source_sha256": "3e1ea370a9de9b9bac0f2bd7775c36cdbd705aa2c8cd73279b567244e4d5159c",
+   "sha256": "3e1ea370a9de9b9bac0f2bd7775c36cdbd705aa2c8cd73279b567244e4d5159c"
+  },
+  {
+   "path": "tests_qis_perf/test_qis_perf.py",
+   "source_path": "tests_qis_perf/test_qis_perf.py",
+   "size": 12591,
+   "source_sha256": "66386e92e0d945ba01aa3311e3ef7eafc30a293a3a23419238a317ed7750cf36",
+   "sha256": "66386e92e0d945ba01aa3311e3ef7eafc30a293a3a23419238a317ed7750cf36"
+  }
+ ]
+}

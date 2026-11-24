@@ -1,0 +1,22 @@
+# BARRIER Sync and Multi-PCU | QIS Tutorial Series EP07
+
+理解 QIS 的多 PCU 同步模型. 实战: 16 PCU 矩阵分块 + BARRIER 同步 + 性能分析.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep07_barrier
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, BARRIER, PCU, NoC, 多核, 同步
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

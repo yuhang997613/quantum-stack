@@ -1,0 +1,22 @@
+# GCC Backend and Peephole Optimization | QIS Tutorial Series EP12
+
+理解 GCC 后端 + peephole 优化. 机器描述文件 + mul+add → MAC 优化案例.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep12_gcc
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, GCC, peephole, 机器描述, .md, RTL
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

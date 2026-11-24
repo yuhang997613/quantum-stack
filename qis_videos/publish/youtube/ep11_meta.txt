@@ -1,0 +1,22 @@
+# LLVM Backend: -march=rv64ixqiswave | QIS Tutorial Series EP11
+
+理解 LLVM 后端集成方式. TableGen 指令定义, RISCVSubtarget hook, Python 发射器.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep11_llvm
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, LLVM, TableGen, RISC-V, Xqiswave, 后端
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

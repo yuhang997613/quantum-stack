@@ -1,0 +1,24 @@
+# 复数寄存器 PSI 实战 | QIS 教学系列 EP05
+
+学会在程序中使用 PSI 寄存器. 实战: 用 PSI 模拟 Bell 态制备, 演示复数运算.
+
+## 章节
+00:00 开场
+00:30 前置: 第4集
+01:00 内容开始
+
+## 配套资源
+- 仓库: https://github.com/weavesummer/WeaveSummer
+- 演示脚本: demos/ep05_psi
+- 规范文档: qis_spec/QIS-1_v1.0_spec.md
+- 视频脚本: qis_videos/demos/ep05_*/
+
+## Tags
+#QIS #PSI #复数寄存器 #量子态 #Bell态
+
+## 订阅
+- 每周三、周日 18:00 更新
+- 三连支持 (点赞/投币/收藏)
+- 评论区提问, 优先回复
+
+#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证

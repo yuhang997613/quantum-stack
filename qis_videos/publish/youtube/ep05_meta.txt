@@ -1,0 +1,22 @@
+# Complex Register PSI in Action | QIS Tutorial Series EP05
+
+学会在程序中使用 PSI 寄存器. 实战: 用 PSI 模拟 Bell 态制备, 演示复数运算.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep05_psi
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, PSI, 复数寄存器, 量子态, Bell态
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV
