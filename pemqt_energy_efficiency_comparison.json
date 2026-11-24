@@ -1,0 +1,789 @@
+{
+  "version": "3.0",
+  "pcu_p2": {
+    "name": "QIS PCU v3.0 P2",
+    "process_nm": 22,
+    "process": "SMIC 22FDX + STT-MRAM (eMRAM)",
+    "vdd_v": 0.75,
+    "freq_ghz": 1.0,
+    "n_cu": 4,
+    "dmem_kb": 64,
+    "imem_kb": 64,
+    "noc_ports": 5,
+    "noc_flit_bits": 24,
+    "power_mw": 0.5,
+    "width_um": 197,
+    "height_um": 160,
+    "area_mm2": 0.0315,
+    "pipeline_stages": 5,
+    "gpr_bits": 32,
+    "n_gpr": 16,
+    "pc_bits": 16,
+    "n_instructions": 29,
+    "n_families": 9
+  },
+  "workload_mix": {
+    "BRH": 0.15,
+    "LSU": 0.2,
+    "SYS": 0.05,
+    "QOP": 0.1,
+    "WOP": 0.2,
+    "MOP": 0.15,
+    "TOP": 0.05,
+    "POP": 0.05,
+    "EMQ": 0.05
+  },
+  "qis_metrics": {
+    "cpi": 3.9375,
+    "ipc": 0.254,
+    "effective_ipc": 1.9048,
+    "avg_ops_per_inst": 7.5,
+    "inst_per_sec": 1015873015.873,
+    "tops": 0.0076,
+    "tops_per_w": 15.2381,
+    "pj_per_op": 0.1366,
+    "tops_per_mm2": 0.2419,
+    "avg_energy_fj": 1024.7917,
+    "avg_dist_pct": 0.3823
+  },
+  "instructions_29": [
+    {
+      "opcode": "0x00",
+      "mnemonic": "QQ",
+      "family": "QOP",
+      "description": "(a*b)+(a*imm) 双乘量子四元",
+      "latency_ns": 3.0,
+      "energy_fj": 850.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.12,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.4,
+        "Q": 0.25,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x04",
+      "mnemonic": "QFT",
+      "family": "QOP",
+      "description": "量子傅里叶变换",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 1.2,
+      "delta_t_k": 0.38,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.2,
+        "Q": 0.4,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x08",
+      "mnemonic": "QWT",
+      "family": "QOP",
+      "description": "量子小波 (Gray 编码+乘)",
+      "latency_ns": 6.0,
+      "energy_fj": 1800.0,
+      "distortion_pct": 0.8,
+      "delta_t_k": 0.28,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.3,
+        "Q": 0.35,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x0C",
+      "mnemonic": "QENT",
+      "family": "QOP",
+      "description": "量子纠缠 (XOR)",
+      "latency_ns": 2.0,
+      "energy_fj": 480.0,
+      "distortion_pct": 0.2,
+      "delta_t_k": 0.05,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.2,
+        "M": 0.5,
+        "Q": 0.25,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x10",
+      "mnemonic": "WCONV",
+      "family": "WOP",
+      "description": "波卷积",
+      "latency_ns": 4.0,
+      "energy_fj": 1200.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.18,
+      "pemqt_5d": {
+        "P": 0.15,
+        "E": 0.25,
+        "M": 0.3,
+        "Q": 0.2,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x14",
+      "mnemonic": "WATT",
+      "family": "WOP",
+      "description": "波注意力 (8-bit 复数乘)",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 1.0,
+      "delta_t_k": 0.36,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.3,
+        "M": 0.25,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x18",
+      "mnemonic": "WPOOL",
+      "family": "WOP",
+      "description": "波池化 (max 模)",
+      "latency_ns": 3.0,
+      "energy_fj": 600.0,
+      "distortion_pct": 0.3,
+      "delta_t_k": 0.1,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.2,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x1C",
+      "mnemonic": "WNORM",
+      "family": "WOP",
+      "description": "波归一化",
+      "latency_ns": 2.0,
+      "energy_fj": 500.0,
+      "distortion_pct": 0.2,
+      "delta_t_k": 0.08,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.2,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x20",
+      "mnemonic": "MSP",
+      "family": "MOP",
+      "description": "矩阵分片",
+      "latency_ns": 5.0,
+      "energy_fj": 1500.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.22,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.25,
+        "M": 0.4,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x24",
+      "mnemonic": "MRT",
+      "family": "MOP",
+      "description": "MoE 路由",
+      "latency_ns": 4.0,
+      "energy_fj": 1200.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.2,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.35,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x28",
+      "mnemonic": "MAC",
+      "family": "MOP",
+      "description": "矩阵乘加",
+      "latency_ns": 12.0,
+      "energy_fj": 3600.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.45,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.35,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x2C",
+      "mnemonic": "MMA",
+      "family": "MOP",
+      "description": "矩阵乘累 (复数)",
+      "latency_ns": 16.0,
+      "energy_fj": 4800.0,
+      "distortion_pct": 0.8,
+      "delta_t_k": 0.6,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x30",
+      "mnemonic": "TTC",
+      "family": "TOP",
+      "description": "熵隧穿 (写入)",
+      "latency_ns": 4.0,
+      "energy_fj": 1500.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.25,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.4,
+        "M": 0.35,
+        "Q": 0.15,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x34",
+      "mnemonic": "TTM",
+      "family": "TOP",
+      "description": "熵隧穿 (Golden 乘)",
+      "latency_ns": 6.0,
+      "energy_fj": 1800.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.3,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.35,
+        "Q": 0.2,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x38",
+      "mnemonic": "TTQ",
+      "family": "TOP",
+      "description": "量子隧穿 (a^(imm<<3))",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.32,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.3,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x40",
+      "mnemonic": "POP_POE",
+      "family": "POP",
+      "description": "光电激发 → Q 态制备 (850nm VCSEL, τ_sp=200ps)",
+      "latency_ns": 3.0,
+      "energy_fj": 350.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.15,
+      "pemqt_5d": {
+        "P": 0.5,
+        "E": 0.2,
+        "M": 0.15,
+        "Q": 0.1,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x44",
+      "mnemonic": "POP_PTR",
+      "family": "POP",
+      "description": "光热辅助读取 (Seebeck S=120μV/K, MTJ TMR)",
+      "latency_ns": 2.0,
+      "energy_fj": 280.0,
+      "distortion_pct": 0.3,
+      "delta_t_k": 0.12,
+      "pemqt_5d": {
+        "P": 0.35,
+        "E": 0.15,
+        "M": 0.25,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0x48",
+      "mnemonic": "POP_PQC",
+      "family": "POP",
+      "description": "光-电-量纠缠 (三模耦合, g/2π≈5GHz)",
+      "latency_ns": 4.0,
+      "energy_fj": 700.0,
+      "distortion_pct": 0.8,
+      "delta_t_k": 0.28,
+      "pemqt_5d": {
+        "P": 0.35,
+        "E": 0.2,
+        "M": 0.15,
+        "Q": 0.25,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x50",
+      "mnemonic": "EMQ_RABI",
+      "family": "EMQ",
+      "description": "Rabi 旋转 (VCMA ξ=35fJ/Vm, B=50mT)",
+      "latency_ns": 5.0,
+      "energy_fj": 900.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.22,
+      "pemqt_5d": {
+        "P": 0.05,
+        "E": 0.4,
+        "M": 0.2,
+        "Q": 0.3,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x54",
+      "mnemonic": "EMQ_CPMG",
+      "family": "EMQ",
+      "description": "动力学解耦 (N=16 π脉冲, T2*>200μs)",
+      "latency_ns": 6.0,
+      "energy_fj": 1200.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.3,
+      "pemqt_5d": {
+        "P": 0.05,
+        "E": 0.35,
+        "M": 0.15,
+        "Q": 0.4,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x60",
+      "mnemonic": "BEQ",
+      "family": "BRH",
+      "description": "等于时跳转 (rs1==rs2 → PC+=sign_ext(imm))",
+      "latency_ns": 1.0,
+      "energy_fj": 120.0,
+      "distortion_pct": 0.1,
+      "delta_t_k": 0.02,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.7,
+        "M": 0.05,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0x64",
+      "mnemonic": "BNE",
+      "family": "BRH",
+      "description": "不等时跳转 (rs1!=rs2 → PC+=sign_ext(imm))",
+      "latency_ns": 1.0,
+      "energy_fj": 120.0,
+      "distortion_pct": 0.1,
+      "delta_t_k": 0.02,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.7,
+        "M": 0.05,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0x68",
+      "mnemonic": "JMP",
+      "family": "BRH",
+      "description": "无条件跳转 (PC+=sign_ext(imm))",
+      "latency_ns": 1.0,
+      "energy_fj": 80.0,
+      "distortion_pct": 0.05,
+      "delta_t_k": 0.01,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.65,
+        "M": 0.05,
+        "Q": 0.05,
+        "Th": 0.25
+      }
+    },
+    {
+      "opcode": "0x6C",
+      "mnemonic": "JAL",
+      "family": "BRH",
+      "description": "跳转并链接 (rd=PC+1, PC+=sign_ext(imm))",
+      "latency_ns": 1.0,
+      "energy_fj": 150.0,
+      "distortion_pct": 0.1,
+      "delta_t_k": 0.02,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.7,
+        "M": 0.05,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0x70",
+      "mnemonic": "LD",
+      "family": "LSU",
+      "description": "加载字 (rd = DMEM[rs1+sign_ext(imm)], 4B对齐)",
+      "latency_ns": 2.0,
+      "energy_fj": 200.0,
+      "distortion_pct": 0.2,
+      "delta_t_k": 0.08,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.4,
+        "M": 0.35,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0x74",
+      "mnemonic": "ST",
+      "family": "LSU",
+      "description": "存储字 (DMEM[rs1+sign_ext(imm)] = rs2, 4B对齐)",
+      "latency_ns": 1.0,
+      "energy_fj": 250.0,
+      "distortion_pct": 0.15,
+      "delta_t_k": 0.1,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.4,
+        "Q": 0.05,
+        "Th": 0.2
+      }
+    },
+    {
+      "opcode": "0xF0",
+      "mnemonic": "BARRIER",
+      "family": "SYS",
+      "description": "屏障同步",
+      "latency_ns": 1.0,
+      "energy_fj": 100.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.01,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    },
+    {
+      "opcode": "0xF1",
+      "mnemonic": "NOP",
+      "family": "SYS",
+      "description": "空操作",
+      "latency_ns": 1.0,
+      "energy_fj": 50.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.01,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    },
+    {
+      "opcode": "0xFF",
+      "mnemonic": "HLT",
+      "family": "SYS",
+      "description": "停机",
+      "latency_ns": 1.0,
+      "energy_fj": 30.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.0,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    }
+  ],
+  "family_summary": {
+    "QOP": {
+      "count": 4,
+      "avg_latency_ns": 4.75,
+      "avg_energy_fj": 1382.5,
+      "avg_distortion_pct": 0.675,
+      "avg_delta_t_k": 0.20750000000000002,
+      "total_energy_fj": 5530.0
+    },
+    "WOP": {
+      "count": 4,
+      "avg_latency_ns": 4.25,
+      "avg_energy_fj": 1175.0,
+      "avg_distortion_pct": 0.525,
+      "avg_delta_t_k": 0.18,
+      "total_energy_fj": 4700.0
+    },
+    "MOP": {
+      "count": 4,
+      "avg_latency_ns": 9.25,
+      "avg_energy_fj": 2775.0,
+      "avg_distortion_pct": 0.55,
+      "avg_delta_t_k": 0.3675,
+      "total_energy_fj": 11100.0
+    },
+    "TOP": {
+      "count": 3,
+      "avg_latency_ns": 6.0,
+      "avg_energy_fj": 1900.0,
+      "avg_distortion_pct": 0.5333333333333333,
+      "avg_delta_t_k": 0.29,
+      "total_energy_fj": 5700.0
+    },
+    "POP": {
+      "count": 3,
+      "avg_latency_ns": 3.0,
+      "avg_energy_fj": 443.3333333333333,
+      "avg_distortion_pct": 0.5,
+      "avg_delta_t_k": 0.18333333333333335,
+      "total_energy_fj": 1330.0
+    },
+    "EMQ": {
+      "count": 2,
+      "avg_latency_ns": 5.5,
+      "avg_energy_fj": 1050.0,
+      "avg_distortion_pct": 0.55,
+      "avg_delta_t_k": 0.26,
+      "total_energy_fj": 2100.0
+    },
+    "BRH": {
+      "count": 4,
+      "avg_latency_ns": 1.0,
+      "avg_energy_fj": 117.5,
+      "avg_distortion_pct": 0.08750000000000001,
+      "avg_delta_t_k": 0.0175,
+      "total_energy_fj": 470.0
+    },
+    "LSU": {
+      "count": 2,
+      "avg_latency_ns": 1.5,
+      "avg_energy_fj": 225.0,
+      "avg_distortion_pct": 0.175,
+      "avg_delta_t_k": 0.09,
+      "total_energy_fj": 450.0
+    },
+    "SYS": {
+      "count": 3,
+      "avg_latency_ns": 1.0,
+      "avg_energy_fj": 60.0,
+      "avg_distortion_pct": 0.0,
+      "avg_delta_t_k": 0.006666666666666667,
+      "total_energy_fj": 180.0
+    }
+  },
+  "competitors": [
+    {
+      "name": "ARM Cortex-M4 (MCU)",
+      "category": "MCU 通用",
+      "process_nm": 40,
+      "freq_mhz": 168,
+      "power_mw": 50,
+      "area_mm2": 0.15,
+      "tops_per_w_16b": 0.1,
+      "tops_per_mm2_16b": 0.05,
+      "pj_per_op": 5000,
+      "bits": 32,
+      "notes": "通用MCU，无AI加速"
+    },
+    {
+      "name": "RISC-V RV32IMC (low-end)",
+      "category": "MCU 通用",
+      "process_nm": 22,
+      "freq_mhz": 200,
+      "power_mw": 2,
+      "area_mm2": 0.03,
+      "tops_per_w_16b": 0.5,
+      "tops_per_mm2_16b": 0.3,
+      "pj_per_op": 2000,
+      "bits": 32,
+      "notes": "开源低功耗RISC-V核"
+    },
+    {
+      "name": "Raspberry Pi RP2040 (Cortex-M0+)",
+      "category": "MCU 通用",
+      "process_nm": 40,
+      "freq_mhz": 133,
+      "power_mw": 25,
+      "area_mm2": 2.0,
+      "tops_per_w_16b": 0.02,
+      "tops_per_mm2_16b": 0.001,
+      "pj_per_op": 20000,
+      "bits": 32,
+      "notes": "双核，含SRAM/外设"
+    },
+    {
+      "name": "Google Coral Edge TPU",
+      "category": "边缘NPU",
+      "process_nm": 14,
+      "freq_mhz": 500,
+      "power_mw": 500,
+      "area_mm2": 8.0,
+      "tops_per_w_16b": 4.0,
+      "tops_per_mm2_16b": 0.5,
+      "pj_per_op": 0.5,
+      "bits": 8,
+      "notes": "INT8 4TOPS/2W"
+    },
+    {
+      "name": "NXP i.MX 8M Plus NPU",
+      "category": "边缘NPU",
+      "process_nm": 14,
+      "freq_mhz": 1000,
+      "power_mw": 500,
+      "area_mm2": 10.0,
+      "tops_per_w_16b": 0.5,
+      "tops_per_mm2_16b": 0.05,
+      "pj_per_op": 4.0,
+      "bits": 8,
+      "notes": "2.3 TOPS INT8"
+    },
+    {
+      "name": "Ambiq Apollo4 Blue Plus",
+      "category": "边缘NPU",
+      "process_nm": 22,
+      "freq_mhz": 192,
+      "power_mw": 0.01,
+      "area_mm2": 0.05,
+      "tops_per_w_16b": 15.0,
+      "tops_per_mm2_16b": 3.0,
+      "pj_per_op": 0.13,
+      "bits": 8,
+      "notes": "SPOT亚阈值技术"
+    },
+    {
+      "name": "Mythic AI MMP (Analog)",
+      "category": "边缘NPU",
+      "process_nm": 40,
+      "freq_mhz": 100,
+      "power_mw": 500,
+      "area_mm2": 12.0,
+      "tops_per_w_16b": 12.0,
+      "tops_per_mm2_16b": 1.0,
+      "pj_per_op": 0.2,
+      "bits": 8,
+      "notes": "模拟存算一体"
+    },
+    {
+      "name": "NVIDIA H100 SXM (Tensor Core)",
+      "category": "云端GPU",
+      "process_nm": 4,
+      "freq_mhz": 1440,
+      "power_mw": 700000,
+      "area_mm2": 814,
+      "tops_per_w_16b": 3.0,
+      "tops_per_mm2_16b": 2.5,
+      "pj_per_op": 0.7,
+      "bits": 8,
+      "notes": "989 TOPS INT8 / 700W"
+    },
+    {
+      "name": "Google TPU v5e",
+      "category": "云端TPU",
+      "process_nm": 5,
+      "freq_mhz": 1000,
+      "power_mw": 250000,
+      "area_mm2": 400,
+      "tops_per_w_16b": 6.0,
+      "tops_per_mm2_16b": 3.8,
+      "pj_per_op": 0.33,
+      "bits": 8,
+      "notes": "197 TOPS INT8 per chip"
+    },
+    {
+      "name": "UPMEM PIM-DIMM",
+      "category": "存内计算",
+      "process_nm": 20,
+      "freq_mhz": 500,
+      "power_mw": 8000,
+      "area_mm2": 60,
+      "tops_per_w_16b": 1.0,
+      "tops_per_mm2_16b": 0.15,
+      "pj_per_op": 2.0,
+      "bits": 16,
+      "notes": "DRAM-PIM 集成"
+    },
+    {
+      "name": "STT-MRAM PIM (Research)",
+      "category": "存内计算",
+      "process_nm": 22,
+      "freq_mhz": 500,
+      "power_mw": 50,
+      "area_mm2": 1.0,
+      "tops_per_w_16b": 20.0,
+      "tops_per_mm2_16b": 2.0,
+      "pj_per_op": 0.1,
+      "bits": 8,
+      "notes": "学术原型，STT-MRAM存算"
+    },
+    {
+      "name": "Intel Loihi 2",
+      "category": "神经形态",
+      "process_nm": 4,
+      "freq_mhz": 1000,
+      "power_mw": 1000,
+      "area_mm2": 31,
+      "tops_per_w_16b": 50.0,
+      "tops_per_mm2_16b": 3.2,
+      "pj_per_op": 0.05,
+      "bits": 1,
+      "notes": "脉冲神经元，异步"
+    },
+    {
+      "name": "IBM TrueNorth",
+      "category": "神经形态",
+      "process_nm": 28,
+      "freq_mhz": 1000,
+      "power_mw": 70,
+      "area_mm2": 430,
+      "tops_per_w_16b": 30.0,
+      "tops_per_mm2_16b": 0.01,
+      "pj_per_op": 0.08,
+      "bits": 1,
+      "notes": "1M神经元，脉冲SNN"
+    }
+  ]
+}

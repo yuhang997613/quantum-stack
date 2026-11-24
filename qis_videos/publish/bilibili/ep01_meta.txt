@@ -1,0 +1,24 @@
+# 什么是 QIS: 量子-波统一指令集 | QIS 教学系列 EP01
+
+本集介绍 QIS 的设计动机: 为什么需要⟪量子-波统一⟫指令集? 对比传统 CPU、AI 加速器、量子计算的痛点, 提出⟪一切皆波⟫的设计哲学.
+
+## 章节
+00:00 开场
+00:30 无前置
+01:00 内容开始
+
+## 配套资源
+- 仓库: https://github.com/weavesummer/WeaveSummer
+- 演示脚本: demos/ep01_hello_qis
+- 规范文档: qis_spec/QIS-1_v1.0_spec.md
+- 视频脚本: qis_videos/demos/ep01_*/
+
+## Tags
+#QIS #指令集 #量子计算 #波计算 #RISC-V扩展
+
+## 订阅
+- 每周三、周日 18:00 更新
+- 三连支持 (点赞/投币/收藏)
+- 评论区提问, 优先回复
+
+#QIS #指令集 #量子计算 #波计算 #RISC-V #LLVM #GCC #形式化验证

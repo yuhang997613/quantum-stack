@@ -1,0 +1,22 @@
+# Debugging: qis_debugger and GDB Plugin | QIS Tutorial Series EP08
+
+学会调试 QIS 程序. 实战: 单步跟踪 + GDB 集成 + VCD 波形分析.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep08_debugging
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, 调试, qis_debugger, qis_gdb, VCD, GTKWave
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

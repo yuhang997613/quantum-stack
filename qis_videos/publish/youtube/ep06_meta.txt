@@ -1,0 +1,22 @@
+# MoE Routing and MRT Instruction | QIS Tutorial Series EP06
+
+掌握 MoE 路由指令. 实战: 8 expert top-2 路由, 模拟 LLM 推理路径.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep06_moe
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, MoE, MRT, MSP, LLM, 8专家
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

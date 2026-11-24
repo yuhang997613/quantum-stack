@@ -1,0 +1,436 @@
+{
+  "engine": {
+    "engine": "qis_top (qis_rtl real-core PCU unit)",
+    "selftest": {
+      "n_insts": 18,
+      "pc": 19,
+      "halted": 1,
+      "barrier": 0,
+      "acc": "0x0000000000000000",
+      "cycles": 22,
+      "backend": "rtl-iverilog",
+      "expect": "halted=1 cycles~22",
+      "status": "OK"
+    }
+  },
+  "cru_chip": {
+    "ok": true,
+    "log": "(cached)",
+    "vvp": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_virt_lab\\_cru_chip.vvp"
+  },
+  "cru_prog": [
+    {
+      "engine": "cru_chip-program",
+      "n_insts": 9,
+      "cycles": 156,
+      "fails": 0,
+      "status": 255,
+      "result": 858993459264,
+      "final": "PASS",
+      "raw_tail": " status=0xff result=0x0000000000000000\nCRICKET_DBG: DIRECT mode fam=1 sub=1 opA=0x08 opB=0x00 cyc=495000\n  [inst 3] fam=1 sub=1 done=1 cyc=29 status=0xff result=0x3600f50040befb59\nCRICKET_DBG: DIRECT mode fam=2 sub=0 opA=0x05 opB=0x00 cyc=805000\nCRICKET_DBG: DIRECT mode fam=2 sub=1 opA=0x00 opB=0x00 cyc=1015000\nCRICKET_DBG: DIRECT mode fam=2 sub=2 opA=0x40 opB=0x00 cyc=1225000\nCRICKET_DBG: DIRECT mode fam=2 sub=3 opA=0x00 opB=0x00 cyc=1415000\n  [inst 7] fam=2 sub=3 done=1 cyc=17 status=0xff result=0x000008182128243b\nCRICKET_DBG: DIRECT mode fam=3 sub=0 opA=0x00 opB=0x00 cyc=1605000\n  [inst 8] fam=3 sub=0 done=1 cyc=15 status=0xff result=0x000000c800000040\nRESULT: n_insts=9 cycles=156 fails=0 status=0xff result=0x000000c800000040\n[FINAL: PASS] cru_chip program-loadable harness\nC:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_virt_lab\\tb_cru_prog.v:164: $finish called at 1775000 (1ps)\n",
+      "chain": "os_wave_kernel",
+      "mapped_insts": 9,
+      "stripped": [
+        "BARRIER"
+      ]
+    },
+    {
+      "engine": "cru_chip-program",
+      "n_insts": 15,
+      "cycles": 270,
+      "fails": 0,
+      "status": 255,
+      "result": 64,
+      "final": "PASS",
+      "raw_tail": "fam=1 sub=3 opA=0x00 opB=0x00 cyc=1575000\nCRICKET_DBG: DIRECT mode fam=2 sub=0 opA=0x05 opB=0x00 cyc=1725000\nCRICKET_DBG: DIRECT mode fam=2 sub=1 opA=0xff opB=0x00 cyc=1935000\nCRICKET_DBG: DIRECT mode fam=2 sub=2 opA=0x00 opB=0x00 cyc=2145000\nCRICKET_DBG: DIRECT mode fam=2 sub=3 opA=0x00 opB=0x00 cyc=2335000\nCRICKET_DBG: DIRECT mode fam=3 sub=0 opA=0x00 opB=0x00 cyc=2525000\nCRICKET_DBG: DIRECT mode fam=3 sub=1 opA=0x00 opB=0x00 cyc=2695000\n  [inst 13] fam=3 sub=1 done=1 cyc=15 status=0xff result=0x000000000000c840\nCRICKET_DBG: DIRECT mode fam=3 sub=2 opA=0x00 opB=0x00 cyc=2865000\n  [inst 14] fam=3 sub=2 done=1 cyc=15 status=0xff result=0x0000000000000040\nRESULT: n_insts=15 cycles=270 fails=0 status=0xff result=0x0000000000000040\n[FINAL: PASS] cru_chip program-loadable harness\nC:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_virt_lab\\tb_cru_prog.v:164: $finish called at 3035000 (1ps)\n",
+      "chain": "core18",
+      "mapped_insts": 15,
+      "stripped": [
+        "BARRIER"
+      ]
+    },
+    {
+      "engine": "cru_chip-program",
+      "n_insts": 4,
+      "cycles": 69,
+      "fails": 0,
+      "status": 255,
+      "result": 36029896540029176,
+      "final": "PASS",
+      "raw_tail": "Not enough words in the file for the requested range [0:255].\n[CRU-PROG] program=4 instructions loaded\nCRICKET_DBG: DIRECT mode fam=0 sub=0 opA=0x10 opB=0x00 cyc=45000\n  [inst 0] fam=0 sub=0 done=1 cyc=14 status=0xff result=0x0000000000800100\nCRICKET_DBG: DIRECT mode fam=0 sub=1 opA=0x00 opB=0x00 cyc=195000\n  [inst 1] fam=0 sub=1 done=1 cyc=13 status=0xff result=0x0000000000800100\nCRICKET_DBG: DIRECT mode fam=0 sub=2 opA=0x00 opB=0x00 cyc=345000\n  [inst 2] fam=0 sub=2 done=1 cyc=13 status=0xff result=0x0000000000000000\nCRICKET_DBG: DIRECT mode fam=1 sub=2 opA=0x02 opB=0x00 cyc=495000\n  [inst 3] fam=1 sub=2 done=1 cyc=29 status=0xff result=0x00800100009000f8\nRESULT: n_insts=4 cycles=69 fails=0 status=0xff result=0x00800100009000f8\n[FINAL: PASS] cru_chip program-loadable harness\nC:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_virt_lab\\tb_cru_prog.v:164: $finish called at 805000 (1ps)\n",
+      "chain": "mini_qq_qft",
+      "mapped_insts": 4,
+      "stripped": []
+    }
+  ],
+  "aware_sched": {
+    "rounds": 3,
+    "pcu": [
+      {
+        "vpc": 0,
+        "chain": "grpA_wave",
+        "cycles": 45,
+        "runs": 3,
+        "halted": true,
+        "priority": 3,
+        "quota_cycles": 40,
+        "barrier_group": "syncA",
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 3,
+        "last": {
+          "n_insts": 11,
+          "pc": 13,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 15,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 1,
+        "chain": "grpA_core18",
+        "cycles": 63,
+        "runs": 3,
+        "halted": true,
+        "priority": 1,
+        "quota_cycles": 40,
+        "barrier_group": "syncA",
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 3,
+        "last": {
+          "n_insts": 17,
+          "pc": 19,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 21,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 2,
+        "chain": "grpB_long",
+        "cycles": 15,
+        "runs": 1,
+        "halted": true,
+        "priority": 2,
+        "quota_cycles": 10,
+        "barrier_group": "syncB",
+        "skipped": 0,
+        "waited": 2,
+        "barrier_arrived": 1,
+        "last": {
+          "n_insts": 11,
+          "pc": 13,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 15,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 3,
+        "chain": "grpB_short",
+        "cycles": 21,
+        "runs": 3,
+        "halted": true,
+        "priority": 1,
+        "quota_cycles": 10,
+        "barrier_group": "syncB",
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 3,
+        "last": {
+          "n_insts": 3,
+          "pc": 5,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 7,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 4,
+        "chain": "solo_mini_q30",
+        "cycles": 81,
+        "runs": 9,
+        "halted": true,
+        "priority": 2,
+        "quota_cycles": 30,
+        "barrier_group": null,
+        "skipped": 3,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 5,
+          "pc": 7,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 9,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 5,
+        "chain": "solo_core_q25",
+        "cycles": 63,
+        "runs": 3,
+        "halted": true,
+        "priority": 1,
+        "quota_cycles": 25,
+        "barrier_group": null,
+        "skipped": 3,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 17,
+          "pc": 19,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 21,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 6,
+        "chain": "solo_starved_q5",
+        "cycles": 15,
+        "runs": 1,
+        "halted": true,
+        "priority": 0,
+        "quota_cycles": 5,
+        "barrier_group": null,
+        "skipped": 2,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 11,
+          "pc": 13,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 15,
+          "backend": "rtl-iverilog"
+        }
+      }
+    ],
+    "checks": {
+      "syncA 每轮会合且 3 轮全释放": true,
+      "syncB: 长链配额 10 < 成本 15 → 第 2/3 轮缺席 (waited=2)": true,
+      "solo_mini 配额 30 → 每轮 3 次 (9×3=27), 3 轮共 9 次": true,
+      "solo_starved 配额 5 < 成本 15 → 首轮放行后跳过 2 轮 (skipped=2)": true
+    }
+  },
+  "bell_after": {
+    "qubits": 256,
+    "rows": 64,
+    "cols": 4,
+    "entangled": 2,
+    "coherent": 0,
+    "mean_coherence": 0.99998828125,
+    "sv": [
+      "+0.707+0.000i",
+      "+0.000+0.000i",
+      "+0.000+0.000i",
+      "+0.707+0.000i"
+    ],
+    "concurrence": 1.0,
+    "p_q0_1": 0.5,
+    "p_q1_1": 0.5
+  },
+  "pool": {
+    "engine": "qis_top",
+    "virtual_pcus": 16,
+    "attached": 3,
+    "rounds": 2,
+    "pcu": [
+      {
+        "vpc": 0,
+        "chain": "os_wave_kernel",
+        "cycles": 30,
+        "runs": 2,
+        "halted": true,
+        "priority": 2,
+        "quota_cycles": null,
+        "barrier_group": null,
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 11,
+          "pc": 13,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 15,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 1,
+        "chain": "core18",
+        "cycles": 42,
+        "runs": 2,
+        "halted": true,
+        "priority": 2,
+        "quota_cycles": null,
+        "barrier_group": null,
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 17,
+          "pc": 19,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 21,
+          "backend": "rtl-iverilog"
+        }
+      },
+      {
+        "vpc": 2,
+        "chain": "mini_qq_qft",
+        "cycles": 18,
+        "runs": 2,
+        "halted": true,
+        "priority": 2,
+        "quota_cycles": null,
+        "barrier_group": null,
+        "skipped": 0,
+        "waited": 0,
+        "barrier_arrived": 0,
+        "last": {
+          "n_insts": 5,
+          "pc": 7,
+          "halted": 1,
+          "barrier": 0,
+          "acc": "0x0000000000000000",
+          "cycles": 9,
+          "backend": "rtl-iverilog"
+        }
+      }
+    ]
+  },
+  "encode_lab": [
+    {
+      "vpc": 0,
+      "chain": "grpA_wave",
+      "priority": 3,
+      "cost": 15,
+      "n_insts": 11,
+      "pc": 13,
+      "halted": 1,
+      "barrier": 1,
+      "acc": "0x0000000000000000",
+      "cycles": 15,
+      "backend": "rtl-iverilog",
+      "group": "syncA"
+    },
+    {
+      "vpc": 1,
+      "chain": "grpA_core18",
+      "priority": 1,
+      "cost": 21,
+      "n_insts": 17,
+      "pc": 19,
+      "halted": 1,
+      "barrier": 1,
+      "acc": "0x0000000000000000",
+      "cycles": 21,
+      "backend": "rtl-iverilog",
+      "group": "syncA"
+    },
+    {
+      "group": "syncA",
+      "members": 2,
+      "barrier_arrived": 2,
+      "released": true,
+      "barrier_event": true
+    },
+    {
+      "vpc": 3,
+      "chain": "grpB_short",
+      "priority": 1,
+      "cost": 7,
+      "n_insts": 3,
+      "pc": 5,
+      "halted": 1,
+      "barrier": 1,
+      "acc": "0x0000000000000000",
+      "cycles": 7,
+      "backend": "rtl-iverilog",
+      "group": "syncB"
+    },
+    {
+      "group": "syncB",
+      "members": 2,
+      "barrier_arrived": 1,
+      "released": false,
+      "barrier_event": true
+    },
+    {
+      "vpc": 4,
+      "chain": "solo_mini_q30",
+      "priority": 2,
+      "cost": 9,
+      "n_insts": 5,
+      "pc": 7,
+      "halted": 1,
+      "barrier": 0,
+      "acc": "0x0000000000000000",
+      "cycles": 9,
+      "backend": "rtl-iverilog",
+      "group": null
+    },
+    {
+      "vpc": 4,
+      "chain": "solo_mini_q30",
+      "priority": 2,
+      "cost": 9,
+      "n_insts": 5,
+      "pc": 7,
+      "halted": 1,
+      "barrier": 0,
+      "acc": "0x0000000000000000",
+      "cycles": 9,
+      "backend": "rtl-iverilog",
+      "group": null
+    },
+    {
+      "vpc": 4,
+      "chain": "solo_mini_q30",
+      "priority": 2,
+      "cost": 9,
+      "n_insts": 5,
+      "pc": 7,
+      "halted": 1,
+      "barrier": 0,
+      "acc": "0x0000000000000000",
+      "cycles": 9,
+      "backend": "rtl-iverilog",
+      "group": null
+    },
+    {
+      "vpc": 5,
+      "chain": "solo_core_q25",
+      "priority": 1,
+      "cost": 21,
+      "n_insts": 17,
+      "pc": 19,
+      "halted": 1,
+      "barrier": 0,
+      "acc": "0x0000000000000000",
+      "cycles": 21,
+      "backend": "rtl-iverilog",
+      "group": null
+    }
+  ]
+}

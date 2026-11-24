@@ -1,0 +1,12 @@
+item,value,unit,process,notes
+dr_ready_score,0.977,fraction,all,
+dr_ready_pct,97.7,%,all,
+dr_ready_bool,True,bool,all,
+instruction_coverage,100,%,all,23/23
+pcu_consistency_passed,12,count,all,out of 12
+tops_per_w_n5,2.056,TOPS/W,TSMC N5,4096 cells
+tops_per_w_22fdx,2.039,TOPS/W,SMIC 22FDX,4096 cells
+die_area_22fdx,3.84,mm²,SMIC 22FDX,
+yield_22fdx,99.6,%,SMIC 22FDX,
+cost_22fdx,0.10,USD/chip,SMIC 22FDX,MPW
+switch_latency,1,cycle,all,v2: 4 cycles

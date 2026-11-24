@@ -1,0 +1,22 @@
+# Wave Domain Programming Model | QIS Tutorial Series EP04
+
+理解「一切皆波」在 QIS 中的实际意义. 介绍 Wave/WavePacket 统一表示, 8 个核心算子, 跨子系统数据流.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep04_wave_domain
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, 波域, 复数, PSI, Wave, 8子系统
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

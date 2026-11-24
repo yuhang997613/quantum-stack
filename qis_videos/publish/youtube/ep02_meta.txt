@@ -1,0 +1,22 @@
+# 18 Core Instructions Deep Dive | QIS Tutorial Series EP02
+
+逐条讲解 QIS 的 18 条核心指令: QOP/WOP/MOP/TOP/SYS 五族, 重点是操作码、延迟、典型用例.
+
+## Chapters
+00:00 Introduction
+00:30 Prerequisites
+01:00 Main content
+
+## Resources
+- Repo: https://github.com/weavesummer/WeaveSummer
+- Demo: demos/ep02_18_instructions
+- Spec: qis_spec/QIS-1_v1.0_spec.md
+
+## Tags
+QIS, 指令集, 汇编, QQ, QFT, MAC, MRT
+
+## Subscribe
+- New episodes every Wed/Sun 18:00 (CST)
+- Like/Subscribe/Comment
+
+#QIS #InstructionSet #QuantumComputing #WaveComputing #RISCV

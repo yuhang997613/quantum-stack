@@ -1,0 +1,483 @@
+{
+  "version": "3.0",
+  "coverage": {
+    "total_instructions": 23,
+    "core_18": 18,
+    "new_5_pop_emq": 5,
+    "families": [
+      "MOP",
+      "POP",
+      "EMQ",
+      "TOP",
+      "SYS",
+      "WOP",
+      "QOP"
+    ],
+    "coverage_pct": 100.0
+  },
+  "family_summary": {
+    "QOP": {
+      "count": 4,
+      "total_latency_ns": 19.0,
+      "total_energy_fj": 5530.0,
+      "avg_distortion_pct": 0.675,
+      "total_delta_t_k": 0.8300000000000001,
+      "avg_latency_ns": 4.75,
+      "avg_energy_fj": 1382.5,
+      "avg_delta_t_k": 0.20750000000000002
+    },
+    "WOP": {
+      "count": 4,
+      "total_latency_ns": 17.0,
+      "total_energy_fj": 4700.0,
+      "avg_distortion_pct": 0.525,
+      "total_delta_t_k": 0.72,
+      "avg_latency_ns": 4.25,
+      "avg_energy_fj": 1175.0,
+      "avg_delta_t_k": 0.18
+    },
+    "MOP": {
+      "count": 4,
+      "total_latency_ns": 37.0,
+      "total_energy_fj": 11100.0,
+      "avg_distortion_pct": 0.55,
+      "total_delta_t_k": 1.4700000000000002,
+      "avg_latency_ns": 9.25,
+      "avg_energy_fj": 2775.0,
+      "avg_delta_t_k": 0.36750000000000005
+    },
+    "TOP": {
+      "count": 3,
+      "total_latency_ns": 18.0,
+      "total_energy_fj": 5700.0,
+      "avg_distortion_pct": 0.5333333333333333,
+      "total_delta_t_k": 0.8700000000000001,
+      "avg_latency_ns": 6.0,
+      "avg_energy_fj": 1900.0,
+      "avg_delta_t_k": 0.29000000000000004
+    },
+    "SYS": {
+      "count": 3,
+      "total_latency_ns": 3.0,
+      "total_energy_fj": 180.0,
+      "avg_distortion_pct": 0.0,
+      "total_delta_t_k": 0.02,
+      "avg_latency_ns": 1.0,
+      "avg_energy_fj": 60.0,
+      "avg_delta_t_k": 0.006666666666666667
+    },
+    "POP": {
+      "count": 2,
+      "total_latency_ns": 4.0,
+      "total_energy_fj": 1050.0,
+      "avg_distortion_pct": 0.45,
+      "total_delta_t_k": 0.35,
+      "avg_latency_ns": 2.0,
+      "avg_energy_fj": 525.0,
+      "avg_delta_t_k": 0.175
+    },
+    "EMQ": {
+      "count": 3,
+      "total_latency_ns": 12.0,
+      "total_energy_fj": 3400.0,
+      "avg_distortion_pct": 0.6,
+      "total_delta_t_k": 0.75,
+      "avg_latency_ns": 4.0,
+      "avg_energy_fj": 1133.3333333333333,
+      "avg_delta_t_k": 0.25
+    }
+  },
+  "instructions": [
+    {
+      "opcode": "0x00",
+      "mnemonic": "QQ",
+      "family": "QOP",
+      "description": "(a*b)+(a*imm) 双乘量子四元",
+      "latency_ns": 3.0,
+      "energy_fj": 850.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.12,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.4,
+        "Q": 0.25,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x04",
+      "mnemonic": "QFT",
+      "family": "QOP",
+      "description": "量子傅里叶变换",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 1.2,
+      "delta_t_k": 0.38,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.2,
+        "Q": 0.4,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x08",
+      "mnemonic": "QWT",
+      "family": "QOP",
+      "description": "量子小波 (Gray 编码+乘)",
+      "latency_ns": 6.0,
+      "energy_fj": 1800.0,
+      "distortion_pct": 0.8,
+      "delta_t_k": 0.28,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.3,
+        "Q": 0.35,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x0C",
+      "mnemonic": "QENT",
+      "family": "QOP",
+      "description": "量子纠缠 (XOR)",
+      "latency_ns": 2.0,
+      "energy_fj": 480.0,
+      "distortion_pct": 0.2,
+      "delta_t_k": 0.05,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.2,
+        "M": 0.5,
+        "Q": 0.25,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x10",
+      "mnemonic": "WCONV",
+      "family": "WOP",
+      "description": "波卷积",
+      "latency_ns": 4.0,
+      "energy_fj": 1200.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.18,
+      "pemqt_5d": {
+        "P": 0.15,
+        "E": 0.25,
+        "M": 0.3,
+        "Q": 0.2,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x14",
+      "mnemonic": "WATT",
+      "family": "WOP",
+      "description": "波注意力 (8-bit 复数乘)",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 1.0,
+      "delta_t_k": 0.36,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.3,
+        "M": 0.25,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x18",
+      "mnemonic": "WPOOL",
+      "family": "WOP",
+      "description": "波池化 (max 模)",
+      "latency_ns": 3.0,
+      "energy_fj": 600.0,
+      "distortion_pct": 0.3,
+      "delta_t_k": 0.1,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.2,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x1C",
+      "mnemonic": "WNORM",
+      "family": "WOP",
+      "description": "波归一化",
+      "latency_ns": 2.0,
+      "energy_fj": 500.0,
+      "distortion_pct": 0.2,
+      "delta_t_k": 0.08,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.2,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x20",
+      "mnemonic": "MSP",
+      "family": "MOP",
+      "description": "矩阵分片",
+      "latency_ns": 5.0,
+      "energy_fj": 1500.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.22,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.25,
+        "M": 0.4,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x24",
+      "mnemonic": "MRT",
+      "family": "MOP",
+      "description": "MoE 路由",
+      "latency_ns": 4.0,
+      "energy_fj": 1200.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.2,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.35,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x28",
+      "mnemonic": "MAC",
+      "family": "MOP",
+      "description": "矩阵乘加",
+      "latency_ns": 12.0,
+      "energy_fj": 3600.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.45,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.35,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x2C",
+      "mnemonic": "MMA",
+      "family": "MOP",
+      "description": "矩阵乘累 (复数)",
+      "latency_ns": 16.0,
+      "energy_fj": 4800.0,
+      "distortion_pct": 0.8,
+      "delta_t_k": 0.6,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.3,
+        "M": 0.3,
+        "Q": 0.3,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x30",
+      "mnemonic": "TTC",
+      "family": "TOP",
+      "description": "熵隧穿 (写入)",
+      "latency_ns": 4.0,
+      "energy_fj": 1500.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.25,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.4,
+        "M": 0.35,
+        "Q": 0.15,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x34",
+      "mnemonic": "TTM",
+      "family": "TOP",
+      "description": "熵隧穿 (Golden 乘)",
+      "latency_ns": 6.0,
+      "energy_fj": 1800.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.3,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.35,
+        "Q": 0.2,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0x38",
+      "mnemonic": "TTQ",
+      "family": "TOP",
+      "description": "量子隧穿 (a^(imm<<3))",
+      "latency_ns": 8.0,
+      "energy_fj": 2400.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.32,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.35,
+        "M": 0.3,
+        "Q": 0.25,
+        "Th": 0.1
+      }
+    },
+    {
+      "opcode": "0xF0",
+      "mnemonic": "BARRIER",
+      "family": "SYS",
+      "description": "屏障同步",
+      "latency_ns": 1.0,
+      "energy_fj": 100.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.01,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    },
+    {
+      "opcode": "0xF1",
+      "mnemonic": "NOP",
+      "family": "SYS",
+      "description": "空操作",
+      "latency_ns": 1.0,
+      "energy_fj": 50.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.01,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    },
+    {
+      "opcode": "0xFF",
+      "mnemonic": "HLT",
+      "family": "SYS",
+      "description": "停机",
+      "latency_ns": 1.0,
+      "energy_fj": 30.0,
+      "distortion_pct": 0.0,
+      "delta_t_k": 0.0,
+      "pemqt_5d": {
+        "P": 0.0,
+        "E": 0.0,
+        "M": 0.0,
+        "Q": 0.0,
+        "Th": 1.0
+      }
+    },
+    {
+      "opcode": "0x40",
+      "mnemonic": "POP_LIGHT",
+      "family": "POP",
+      "description": "光子-操作 (850nm 脉冲触发)",
+      "latency_ns": 1.5,
+      "energy_fj": 350.0,
+      "distortion_pct": 0.4,
+      "delta_t_k": 0.15,
+      "pemqt_5d": {
+        "P": 0.5,
+        "E": 0.2,
+        "M": 0.15,
+        "Q": 0.1,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x44",
+      "mnemonic": "POP_PHASE",
+      "family": "POP",
+      "description": "光子-相位调制 (LiNbO3, Vpi=3.5V)",
+      "latency_ns": 2.5,
+      "energy_fj": 700.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.2,
+      "pemqt_5d": {
+        "P": 0.55,
+        "E": 0.25,
+        "M": 0.1,
+        "Q": 0.05,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x50",
+      "mnemonic": "EMQ_AMP",
+      "family": "EMQ",
+      "description": "电磁-量子-放大 (TIA 80dB, 20GHz)",
+      "latency_ns": 3.0,
+      "energy_fj": 900.0,
+      "distortion_pct": 0.6,
+      "delta_t_k": 0.22,
+      "pemqt_5d": {
+        "P": 0.15,
+        "E": 0.4,
+        "M": 0.1,
+        "Q": 0.3,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x54",
+      "mnemonic": "EMQ_FREQ",
+      "family": "EMQ",
+      "description": "电磁-量子-频率 (PLL 5.8GHz, jitter<100fs)",
+      "latency_ns": 4.0,
+      "energy_fj": 1100.0,
+      "distortion_pct": 0.7,
+      "delta_t_k": 0.25,
+      "pemqt_5d": {
+        "P": 0.1,
+        "E": 0.45,
+        "M": 0.05,
+        "Q": 0.35,
+        "Th": 0.05
+      }
+    },
+    {
+      "opcode": "0x58",
+      "mnemonic": "EMQ_COUPLE",
+      "family": "EMQ",
+      "description": "电磁-量子-耦合 (Q>1000, kappa/2pi<5MHz)",
+      "latency_ns": 5.0,
+      "energy_fj": 1400.0,
+      "distortion_pct": 0.5,
+      "delta_t_k": 0.28,
+      "pemqt_5d": {
+        "P": 0.2,
+        "E": 0.35,
+        "M": 0.1,
+        "Q": 0.3,
+        "Th": 0.05
+      }
+    }
+  ]
+}
