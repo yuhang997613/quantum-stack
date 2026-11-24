@@ -1,12 +1,31 @@
 name: ci
+
 on: [push, pull_request]
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Repository self-check
+
+      # numpy is the only hard runtime dependency of the two green suites.
+      - name: Install runtime dependency
+        run: python -m pip install --upgrade pip numpy
+
+      - name: Repository self-check (hashes, compile, README links)
         run: python verify.py
+
+      - name: quantum_base suite
+        env:
+          PYTHONUTF8: "1"
+        run: python quantum_base/tests/test_quantum_base.py
+
+      - name: quantum_comm suite
+        env:
+          PYTHONUTF8: "1"
+        run: python -X utf8 quantum_comm/tests/test_quantum_comm.py

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-stack"
+version = "0.1.0"
+description = "Quantum primitives/simulator, communication-storage-orchestration backends, QKD flows, virtual lab and teaching material"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "WeaveSummer Authors" }]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+# Engineering backends: sqlite is stdlib; redis is only needed for kind="redis".
+backends = ["redis>=5.0", "fakeredis>=2.0"]
+# Optional cross-validation of the simulator against Qiskit.
+qiskit = ["qiskit>=1.0"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/yuhang997613/quantum-stack"
+
+[tool.setuptools]
+# Flat layout: only the two dependency-light packages are installable. qis_virt_lab
+# and qis_videos are scripts/data that depend on sibling monorepo checkouts.
+packages = ["quantum_base", "quantum_comm", "quantum_comm.backends"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+# Only the suites that are green today. Left out on purpose:
+#   tests/          imports scripts/qkd_audit.py, which was never exported
+#   tests_qis_perf/ imports qis_perf, which was never exported
+#   quantum_comm/tests/test_backends.py needs weave_summer_os (pcb runtime)
+# See docs/REVIEW.md for the evidence.
+testpaths = [
+    "quantum_base/tests/test_quantum_base.py",
+    "quantum_comm/tests/test_quantum_comm.py",
+]
+addopts = "-q -ra"
+markers = [
+    "slow: marks tests as slow",
+    "qiskit: requires qiskit to be installed",
+]
