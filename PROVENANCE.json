@@ -81,7 +81,7 @@
    "source_path": "pemqt_energy_efficiency_comparison.json",
    "size": 18386,
    "source_sha256": "03d8b8e82f08b1fb30ea102f41416d6217c7e15a27556fdf9972780d5abd7caa",
-   "sha256": "03d8b8e82f08b1fb30ea102f41416d6217c7e15a27556fdf9972780d5abd7caa"
+   "sha256": "115695598872396de80a27be79f6421b6b46159f74fa787e2200c7b74e22b008"
   },
   {
    "path": "pemqt_pcu_v3_consistency.py",
@@ -130,42 +130,42 @@
    "source_path": "pemqt_v3_22fdx.json",
    "size": 1711,
    "source_sha256": "0406fb68dfae7de4a1bc031f03a9c31c98cc1db44f39a2a7aef237beab018bc9",
-   "sha256": "0406fb68dfae7de4a1bc031f03a9c31c98cc1db44f39a2a7aef237beab018bc9"
+   "sha256": "01e4333068d7dd8eafd37abe44479c86a89116005c84d801bac7235fe0c0347f"
   },
   {
    "path": "pemqt_v3_23_instructions.csv",
    "source_path": "pemqt_v3_23_instructions.csv",
    "size": 2957,
    "source_sha256": "cb2367a42d6ab1cb26c476ba1610713868a798f6675aefb548bb69b2bd70563c",
-   "sha256": "cb2367a42d6ab1cb26c476ba1610713868a798f6675aefb548bb69b2bd70563c"
+   "sha256": "043ed699dbd804c70bdfe6378329b68aa9724638b58559523ddd004ee0dfc63d"
   },
   {
    "path": "pemqt_v3_23_instructions.json",
    "source_path": "pemqt_v3_23_instructions.json",
    "size": 10972,
    "source_sha256": "43776d93a7ba81f2d2ecaeac9eb2e63c2b6564491dc6a347e6bd0b96cca5afc9",
-   "sha256": "43776d93a7ba81f2d2ecaeac9eb2e63c2b6564491dc6a347e6bd0b96cca5afc9"
+   "sha256": "49c41471a51f2d53fc6155e97bdb5a4d3aad58bb6ea20406561f56ece1d4af08"
   },
   {
    "path": "pemqt_v3_29_instructions.csv",
    "source_path": "pemqt_v3_29_instructions.csv",
    "size": 2589,
    "source_sha256": "4c56847edb0ac847445cd07666c57107ed1c20a87e4dc7c4bf9b206b03b1faa3",
-   "sha256": "4c56847edb0ac847445cd07666c57107ed1c20a87e4dc7c4bf9b206b03b1faa3"
+   "sha256": "52c73da2b54ddf43fa48c4eae0bb4467ccf9eb4e612810c593757e3e581f5071"
   },
   {
    "path": "pemqt_v3_29_instructions.json",
    "source_path": "pemqt_v3_29_instructions.json",
    "size": 13770,
    "source_sha256": "3baec4c6cb7c34cdcf94356f77b106ac4a94b1ac3fd961a308d927d1f844c059",
-   "sha256": "3baec4c6cb7c34cdcf94356f77b106ac4a94b1ac3fd961a308d927d1f844c059"
+   "sha256": "0c2f50f161df8b5b9244ca130e249b4d649bbb90093bc6a41b137b4885029eb4"
   },
   {
    "path": "pemqt_v3_full.json",
    "source_path": "pemqt_v3_full.json",
    "size": 25932,
    "source_sha256": "b59ebb9440e83f7e235a7898914837549e06d05214a1bd4d01358214943f0825",
-   "sha256": "b59ebb9440e83f7e235a7898914837549e06d05214a1bd4d01358214943f0825"
+   "sha256": "399957b23611e3828b4b1c957b45a8bf8062b94a4ad6966dcac3a15c588e7609"
   },
   {
    "path": "pemqt_v3_main.py",
@@ -179,14 +179,14 @@
    "source_path": "pemqt_v3_summary.csv",
    "size": 460,
    "source_sha256": "b3d4f12b1ad8bf330ac29d6a6479c1629162687f253d5ddc259abfa2799f0047",
-   "sha256": "b3d4f12b1ad8bf330ac29d6a6479c1629162687f253d5ddc259abfa2799f0047"
+   "sha256": "8811e03da5ada837599f2245ccd4232a23aad64845dd2bcff6c103804631dd23"
   },
   {
    "path": "pemqt_v3_tsmc_n5.json",
    "source_path": "pemqt_v3_tsmc_n5.json",
    "size": 1695,
    "source_sha256": "9aeeddf5c0db3a143c22dbc0ab3faed2d443a032dbd5b32ad0a877bf386ac236",
-   "sha256": "9aeeddf5c0db3a143c22dbc0ab3faed2d443a032dbd5b32ad0a877bf386ac236"
+   "sha256": "fc52c488632585eb4dcd4306b7d8dfcb2539d808971b8680832027b632ce64fe"
   },
   {
    "path": "photonic_excitation_bridge.py",
@@ -228,7 +228,7 @@
    "source_path": "qtm_results.json",
    "size": 4529,
    "source_sha256": "238345f1f96f8f8eae27ca41b5f9d1df6b786b1b0ec70c8b9cb9210a57856322",
-   "sha256": "238345f1f96f8f8eae27ca41b5f9d1df6b786b1b0ec70c8b9cb9210a57856322"
+   "sha256": "fa71720c31ca0cdc39508facf91f2a441d47730fec93a08146c8e30b09d3ee55"
   },
   {
    "path": "stt_closed_loop.py",
@@ -242,7 +242,7 @@
    "source_path": "stt_closed_loop_result.json",
    "size": 34410,
    "source_sha256": "8accbf7bf96ea9a8e49a1e9467f8aa5281324a17f984b916bea6ead330b9f2af",
-   "sha256": "8accbf7bf96ea9a8e49a1e9467f8aa5281324a17f984b916bea6ead330b9f2af"
+   "sha256": "cc8f69371a1017b1fce1111b13b0f5920bf377dda3d5bcf70c7567c65d848e56"
   },
   {
    "path": "tunneling_analysis.py",
@@ -291,7 +291,7 @@
    "source_path": "vcma_vs_stt_result.json",
    "size": 12773,
    "source_sha256": "533841efe7ac95075ecd0a51e167dce0608a16e62588531a0924456451987755",
-   "sha256": "533841efe7ac95075ecd0a51e167dce0608a16e62588531a0924456451987755"
+   "sha256": "bc54360add61924f10bb6c4c805690b8af48f0632fd705d6a669bed311e0bb9f"
   },
   {
    "path": "vcma_vs_stt_spice_compare.py",
@@ -403,280 +403,280 @@
    "source_path": "qis_videos/publish/all_episodes.json",
    "size": 31437,
    "source_sha256": "db37d5e52343483ec263477ca6a3157f07083c6ab7dc7182a9859a9094e681a8",
-   "sha256": "db37d5e52343483ec263477ca6a3157f07083c6ab7dc7182a9859a9094e681a8"
+   "sha256": "e7355429e4c58c600a045e40c202efe7ed3059d2c05d2789e0fd07ba5cd35e66"
   },
   {
    "path": "qis_videos/publish/index.md",
    "source_path": "qis_videos/publish/index.md",
    "size": 2650,
    "source_sha256": "0e5106cdce0fb77c16c57935b0a185579c8310ea7500ebe2761e8259fe50d89c",
-   "sha256": "0e5106cdce0fb77c16c57935b0a185579c8310ea7500ebe2761e8259fe50d89c"
+   "sha256": "619e7e743dcddaa38c9a54f5866239d4fa1542a4c420d5f8eb1c49dcdb3fe30c"
   },
   {
    "path": "qis_videos/publish/publish_checklist.md",
    "source_path": "qis_videos/publish/publish_checklist.md",
    "size": 1220,
    "source_sha256": "a557664acf828a957153879fc30847dcf1a6c7c462a9b1a592d46c3d5e742d99",
-   "sha256": "a557664acf828a957153879fc30847dcf1a6c7c462a9b1a592d46c3d5e742d99"
+   "sha256": "e9170a3e06d8fa3f5f1088354dec832b1866238824e864316f2a0b8b4b74f5fe"
   },
   {
    "path": "qis_videos/publish/bilibili/ep01_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep01_meta.txt",
    "size": 778,
    "source_sha256": "350fff83c0344ff5bdf1279b1b84a83b8fe7b65b2785137bcd1e7cae9d2c392f",
-   "sha256": "350fff83c0344ff5bdf1279b1b84a83b8fe7b65b2785137bcd1e7cae9d2c392f"
+   "sha256": "951193368b22bc593e9388f49373cdf843d6df0a70b2f5ab327732721cceba9a"
   },
   {
    "path": "qis_videos/publish/bilibili/ep02_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep02_meta.txt",
    "size": 695,
    "source_sha256": "5fcc0ad505260de46f41c53eca34a4e5fe26df26aeef8f51a39559ee2d4a269b",
-   "sha256": "5fcc0ad505260de46f41c53eca34a4e5fe26df26aeef8f51a39559ee2d4a269b"
+   "sha256": "1b14e0a27e1c90a2e468a53f4ebe50721507776fdac94f9406b5b83ba95fc2b6"
   },
   {
    "path": "qis_videos/publish/bilibili/ep03_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep03_meta.txt",
    "size": 718,
    "source_sha256": "0c3f117b477cee917bd964527e59659469285916282f327aabdd3eb5d9cf9f0b",
-   "sha256": "0c3f117b477cee917bd964527e59659469285916282f327aabdd3eb5d9cf9f0b"
+   "sha256": "189c73988d25dd4041e831678cd92e885153e6802e2a615c4ec76d206b9c91a6"
   },
   {
    "path": "qis_videos/publish/bilibili/ep04_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep04_meta.txt",
    "size": 710,
    "source_sha256": "4c83f65adedda408a857d0cd316cedbd9738cb7e5c6558032953ca9cddefab9e",
-   "sha256": "4c83f65adedda408a857d0cd316cedbd9738cb7e5c6558032953ca9cddefab9e"
+   "sha256": "75c385b745a95e6ec9082c53a6ddf5b77b4cf03ae830349522e4c41833face22"
   },
   {
    "path": "qis_videos/publish/bilibili/ep05_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep05_meta.txt",
    "size": 675,
    "source_sha256": "cfd50af3f0b6fd7d60d65a570d72e75cc22223c14a2f0c0e8137668772bc81ba",
-   "sha256": "cfd50af3f0b6fd7d60d65a570d72e75cc22223c14a2f0c0e8137668772bc81ba"
+   "sha256": "7b4ca36a037c87f406172dbbb5b7e52fe6027db3cef06b8bcc32828fd1f6e520"
   },
   {
    "path": "qis_videos/publish/bilibili/ep06_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep06_meta.txt",
    "size": 645,
    "source_sha256": "114b6b153f24baa144d261fff8d5b01a7a2b73eea17353f15239005c2f9bda08",
-   "sha256": "114b6b153f24baa144d261fff8d5b01a7a2b73eea17353f15239005c2f9bda08"
+   "sha256": "577cc8f7f2d4d135bf291ef2bd59b7a90a5e5a9475f5148d48e584e1fb090c41"
   },
   {
    "path": "qis_videos/publish/bilibili/ep07_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep07_meta.txt",
    "size": 671,
    "source_sha256": "72b4824bdc3d5e8ffd052fa15cc25d88d1d1ec47c5589c602124dd3072392959",
-   "sha256": "72b4824bdc3d5e8ffd052fa15cc25d88d1d1ec47c5589c602124dd3072392959"
+   "sha256": "3e894985eee25ca8ae6972405b458b6ec45005873064e685913602cee529fb97"
   },
   {
    "path": "qis_videos/publish/bilibili/ep08_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep08_meta.txt",
    "size": 676,
    "source_sha256": "a4cf9fc1fdffbf2f539ad4f4d726f8706662b09b4266cb69edcb8e537e0f86f9",
-   "sha256": "a4cf9fc1fdffbf2f539ad4f4d726f8706662b09b4266cb69edcb8e537e0f86f9"
+   "sha256": "039f90faddd2ba4621d70c8daee830a96ef27b2d8621410b455dce206292f81d"
   },
   {
    "path": "qis_videos/publish/bilibili/ep09_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep09_meta.txt",
    "size": 707,
    "source_sha256": "61b1725f50b5b2788ab288770b0c777bc149d8b39a6233a113e20fb933465431",
-   "sha256": "61b1725f50b5b2788ab288770b0c777bc149d8b39a6233a113e20fb933465431"
+   "sha256": "da73d1dec394874e44ef3d3053d6b80ad30d551b2d594b4a0a1658e0e1592c5e"
   },
   {
    "path": "qis_videos/publish/bilibili/ep10_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep10_meta.txt",
    "size": 731,
    "source_sha256": "f0f5e596e03f51e66d61fd020d7bd25afea97f3a548b58853271c43cb663221f",
-   "sha256": "f0f5e596e03f51e66d61fd020d7bd25afea97f3a548b58853271c43cb663221f"
+   "sha256": "95a2bb84801b5661c06664332a3eed66f0d7c1eaa60e2318a367e1625cf2bdfe"
   },
   {
    "path": "qis_videos/publish/bilibili/ep11_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep11_meta.txt",
    "size": 681,
    "source_sha256": "4ab46a4990e855c1908c1044428bb7438a4c24e4bbb7be857ea52b02d69cd125",
-   "sha256": "4ab46a4990e855c1908c1044428bb7438a4c24e4bbb7be857ea52b02d69cd125"
+   "sha256": "7c17395ba127db0398c0f0e6ec32fe241dcb9af2dbfae6a10982c10b10dc55be"
   },
   {
    "path": "qis_videos/publish/bilibili/ep12_meta.txt",
    "source_path": "qis_videos/publish/bilibili/ep12_meta.txt",
    "size": 671,
    "source_sha256": "2215bcfa06b6740d7e3c6e52fc27d787a85a305d4ab474b8efe90aee6067bcce",
-   "sha256": "2215bcfa06b6740d7e3c6e52fc27d787a85a305d4ab474b8efe90aee6067bcce"
+   "sha256": "23c014c05e50079066c4d4a65776f4abc16f0f5322d29eca196a0fb5e885cd30"
   },
   {
    "path": "qis_videos/publish/schedule/publish_schedule.md",
    "source_path": "qis_videos/publish/schedule/publish_schedule.md",
    "size": 1394,
    "source_sha256": "384a0c1369df48d91cd0d3f887170f0d75cf8379fdb56555454395a1701e8329",
-   "sha256": "384a0c1369df48d91cd0d3f887170f0d75cf8379fdb56555454395a1701e8329"
+   "sha256": "8ff6c851fa504f676b96acb27a6cc1b391adc5ab5ee5b587dbe9bb511d38902e"
   },
   {
    "path": "qis_videos/publish/youtube/ep01_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep01_chapters.txt",
    "size": 99,
    "source_sha256": "5fbaad73ab73d1fcb27cba4f61041353b372fd8a75a58027941ecb673bc685d8",
-   "sha256": "5fbaad73ab73d1fcb27cba4f61041353b372fd8a75a58027941ecb673bc685d8"
+   "sha256": "c362f968793c15bcbddec9e76ab7b6cd6e5f9a92f324b5b59cb75baed26c9e25"
   },
   {
    "path": "qis_videos/publish/youtube/ep01_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep01_meta.txt",
    "size": 674,
    "source_sha256": "f9aecb9b09c1d64eba5600f674fdfdf4df8e49e73bb4bf7290fcfadea3cd8c07",
-   "sha256": "f9aecb9b09c1d64eba5600f674fdfdf4df8e49e73bb4bf7290fcfadea3cd8c07"
+   "sha256": "2955471737c93e9d40490400b07022e30ba4184bcfc028977a4b5810834f9986"
   },
   {
    "path": "qis_videos/publish/youtube/ep02_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep02_chapters.txt",
    "size": 99,
    "source_sha256": "04b01dcf07365511e90c0f44dcb988af6391f90ce1b9381f4cbd2309aee7acbb",
-   "sha256": "04b01dcf07365511e90c0f44dcb988af6391f90ce1b9381f4cbd2309aee7acbb"
+   "sha256": "72f16dad9dbaa6841560f14a62c8444321f90d9713c5946ae6577686fb166333"
   },
   {
    "path": "qis_videos/publish/youtube/ep02_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep02_meta.txt",
    "size": 594,
    "source_sha256": "70eab4a1a54ce09e5ba5c978160c68b583a72f8604c8889cb880fb6f2f6ff2c2",
-   "sha256": "70eab4a1a54ce09e5ba5c978160c68b583a72f8604c8889cb880fb6f2f6ff2c2"
+   "sha256": "0aad288e52e1a4d73aa519b3b6dacee44868d28d5454664a0c4cf6212c8868ba"
   },
   {
    "path": "qis_videos/publish/youtube/ep03_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep03_chapters.txt",
    "size": 99,
    "source_sha256": "3c07f5ea4ce3dc7a6cfc9e4109c1cf96828c198056134a3993504d318b7d7f2a",
-   "sha256": "3c07f5ea4ce3dc7a6cfc9e4109c1cf96828c198056134a3993504d318b7d7f2a"
+   "sha256": "11740cf2a482ddad1fbfeecc429a481dc52ab7c224ec52e220b64e4291d026d2"
   },
   {
    "path": "qis_videos/publish/youtube/ep03_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep03_meta.txt",
    "size": 613,
    "source_sha256": "0eae6ff9ce1ab7d3c5d1aa86bbd1988421617e869d2307cdf076df3590e9b7b3",
-   "sha256": "0eae6ff9ce1ab7d3c5d1aa86bbd1988421617e869d2307cdf076df3590e9b7b3"
+   "sha256": "26c89d19b74cbea4c588a03707eba98f10e2703741474a036e27d21d19678616"
   },
   {
    "path": "qis_videos/publish/youtube/ep04_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep04_chapters.txt",
    "size": 99,
    "source_sha256": "626e703c5f40b7cc644c4e04db6110450b93231d9ebe9cfb348c5e957e11c692",
-   "sha256": "626e703c5f40b7cc644c4e04db6110450b93231d9ebe9cfb348c5e957e11c692"
+   "sha256": "2c3d605996d403c2f1b0171d59d88f7c4aa53fd05b135d45656bcfcd71472b65"
   },
   {
    "path": "qis_videos/publish/youtube/ep04_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep04_meta.txt",
    "size": 608,
    "source_sha256": "a3aa36c1920cca76107c1b97323e77b13d8f91f2baab51aa711a6ab71573fbd8",
-   "sha256": "a3aa36c1920cca76107c1b97323e77b13d8f91f2baab51aa711a6ab71573fbd8"
+   "sha256": "b0025f7567947abcdcd090a8e18a36bb256dc733c30f8d62079fed4ab04c1280"
   },
   {
    "path": "qis_videos/publish/youtube/ep05_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep05_chapters.txt",
    "size": 99,
    "source_sha256": "aa0126f92e3b1df3732bf1c450ae229e2d28e15fa38cea0450747f9718e374b9",
-   "sha256": "aa0126f92e3b1df3732bf1c450ae229e2d28e15fa38cea0450747f9718e374b9"
+   "sha256": "be00ef7befb223eb40dcf8172c8dc41d2b7f405068cd983c9a72e4a12422468a"
   },
   {
    "path": "qis_videos/publish/youtube/ep05_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep05_meta.txt",
    "size": 572,
    "source_sha256": "49c5c8cde9a7eb9c00b887082e1d620cc2da7c750f3ccdb470b969641f070bb9",
-   "sha256": "49c5c8cde9a7eb9c00b887082e1d620cc2da7c750f3ccdb470b969641f070bb9"
+   "sha256": "33f81ca058f432d01b1ebfda94adbc3c9e2fcde9ac09ab2d410be5f8e0d8e900"
   },
   {
    "path": "qis_videos/publish/youtube/ep06_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep06_chapters.txt",
    "size": 99,
    "source_sha256": "b3f382d03c5ee7a8973dfc7534210fd157585b8c3bdfbf0dd3f7cea7adc0c155",
-   "sha256": "b3f382d03c5ee7a8973dfc7534210fd157585b8c3bdfbf0dd3f7cea7adc0c155"
+   "sha256": "91b97efa6682258285d1924ea8da93f7a340242f66e9f5401dfc9a84d6b18968"
   },
   {
    "path": "qis_videos/publish/youtube/ep06_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep06_meta.txt",
    "size": 542,
    "source_sha256": "9f47258b00bcf08d797b882ad1e4893cc04f12b941942b785b046f55104e5d70",
-   "sha256": "9f47258b00bcf08d797b882ad1e4893cc04f12b941942b785b046f55104e5d70"
+   "sha256": "c1fef239ac846cb95f82d5fcce5edc306ba66c1b55e84f1c7dcda19cc698e8cf"
   },
   {
    "path": "qis_videos/publish/youtube/ep07_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep07_chapters.txt",
    "size": 99,
    "source_sha256": "e2f76f3932fa889a87016df8cdea785b5507f7b3dfe387a674f126e206acffa6",
-   "sha256": "e2f76f3932fa889a87016df8cdea785b5507f7b3dfe387a674f126e206acffa6"
+   "sha256": "9cab9dd74ad62faf614061a209cf5b36f1d1aa6b8bc541ce5ddede26d9cfca85"
   },
   {
    "path": "qis_videos/publish/youtube/ep07_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep07_meta.txt",
    "size": 563,
    "source_sha256": "b1f1d9f3babc7fde420c4c33293bf8418180b9303e24027e6ecdf4bd4e25365a",
-   "sha256": "b1f1d9f3babc7fde420c4c33293bf8418180b9303e24027e6ecdf4bd4e25365a"
+   "sha256": "2a456180e5a2f6ac810e298020b19e02a0ceed0990220a99bcd0e62a2d411052"
   },
   {
    "path": "qis_videos/publish/youtube/ep08_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep08_chapters.txt",
    "size": 99,
    "source_sha256": "3f09f53ae16b870a6f5e877f8b04b56effcb69b56efe8bd34be0d83edca28c5f",
-   "sha256": "3f09f53ae16b870a6f5e877f8b04b56effcb69b56efe8bd34be0d83edca28c5f"
+   "sha256": "3fd073ec3250396b68985ea0d68a7d186c75c92b7d1f94c9c0eb4dd9bb87bee4"
   },
   {
    "path": "qis_videos/publish/youtube/ep08_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep08_meta.txt",
    "size": 569,
    "source_sha256": "e235d7eb90c927388eb40e4bd427d1eeed47e541596284b6be8de7ff15834f93",
-   "sha256": "e235d7eb90c927388eb40e4bd427d1eeed47e541596284b6be8de7ff15834f93"
+   "sha256": "fff9bfef60d3b7e348b00daaf3a201d77b0968011296bea375e8df0d7082585b"
   },
   {
    "path": "qis_videos/publish/youtube/ep09_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep09_chapters.txt",
    "size": 99,
    "source_sha256": "1c4dad2992c8f5c8088dde4eb2e9914c0c86d40eecbf761b568500ce936d3a4a",
-   "sha256": "1c4dad2992c8f5c8088dde4eb2e9914c0c86d40eecbf761b568500ce936d3a4a"
+   "sha256": "6a4a6ac22a88a092e9aaa5a6819e932a831918a8985376192e1b0d581caea355"
   },
   {
    "path": "qis_videos/publish/youtube/ep09_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep09_meta.txt",
    "size": 608,
    "source_sha256": "91efca2f7ea48051b06fad7001011928ef828142668ec96d44143d5b9874bbd3",
-   "sha256": "91efca2f7ea48051b06fad7001011928ef828142668ec96d44143d5b9874bbd3"
+   "sha256": "e920eb7ff6dbf81bce6bca876878ca471fad905c915d9282e127d97a1cb076ba"
   },
   {
    "path": "qis_videos/publish/youtube/ep10_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep10_chapters.txt",
    "size": 99,
    "source_sha256": "26ed43253dcb21257c9b9115ea2cc8237e421c7cdd07caa08f5aeef70388383d",
-   "sha256": "26ed43253dcb21257c9b9115ea2cc8237e421c7cdd07caa08f5aeef70388383d"
+   "sha256": "8b3678efb8715a6149fbab7e4ecfa65b40988a07cc4a40a4cd3e3c127d4f7674"
   },
   {
    "path": "qis_videos/publish/youtube/ep10_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep10_meta.txt",
    "size": 632,
    "source_sha256": "6e497eef943168e40206174ac16dc7f09d260ddf55c5d9ec72ff64bdb777077a",
-   "sha256": "6e497eef943168e40206174ac16dc7f09d260ddf55c5d9ec72ff64bdb777077a"
+   "sha256": "ae46b848de85a5c81175a4a3d83ad83d3f00d3e676a783d56a6fbf9bb02518d0"
   },
   {
    "path": "qis_videos/publish/youtube/ep11_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep11_chapters.txt",
    "size": 99,
    "source_sha256": "6d23d90fd61168976e6fbed11836f1195c986332fe01fbce4bd74f2b0dd56b4d",
-   "sha256": "6d23d90fd61168976e6fbed11836f1195c986332fe01fbce4bd74f2b0dd56b4d"
+   "sha256": "7f2aa71b34ec8460c8930377453f8114be81bd38facff5465feeafb678233eea"
   },
   {
    "path": "qis_videos/publish/youtube/ep11_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep11_meta.txt",
    "size": 572,
    "source_sha256": "01c1f6f78b4b36356d73eed0019e4f58160b66bd531ddad1f494f173b20b20ca",
-   "sha256": "01c1f6f78b4b36356d73eed0019e4f58160b66bd531ddad1f494f173b20b20ca"
+   "sha256": "7397f0c456f1383d69435afc344311b44aad2a103fe7ee3491c421f0f673290b"
   },
   {
    "path": "qis_videos/publish/youtube/ep12_chapters.txt",
    "source_path": "qis_videos/publish/youtube/ep12_chapters.txt",
    "size": 99,
    "source_sha256": "3f955ffb2d82e1257cc321830be0ed1482754f979add2a363a9b99cd4b194418",
-   "sha256": "3f955ffb2d82e1257cc321830be0ed1482754f979add2a363a9b99cd4b194418"
+   "sha256": "612893e2edbff1c750676a2a53863ff86bbd7576a44af19177d81632f1e44aed"
   },
   {
    "path": "qis_videos/publish/youtube/ep12_meta.txt",
    "source_path": "qis_videos/publish/youtube/ep12_meta.txt",
    "size": 565,
    "source_sha256": "c3441e151b91ef816d9f4bd87edf24a8942fe689f8043c9b11ba0d7da5f09cbc",
-   "sha256": "c3441e151b91ef816d9f4bd87edf24a8942fe689f8043c9b11ba0d7da5f09cbc"
+   "sha256": "859236c9f5c0d3ef496ad033e189c6a045805a12d4be97d0446f5f05d07a0d95"
   },
   {
    "path": "qis_virt_lab/circuits.py",
@@ -697,7 +697,7 @@
    "source_path": "qis_virt_lab/lab_results.json",
    "size": 12746,
    "source_sha256": "0349f8926e461359c6dd71c1d8bfdb3210e6e0775daf31e8b1ba878f4014ec6b",
-   "sha256": "0349f8926e461359c6dd71c1d8bfdb3210e6e0775daf31e8b1ba878f4014ec6b"
+   "sha256": "0fa8a34e579f1e8368c65a916390a3411f9bde2df3ba72cc744418bcbf7d416a"
   },
   {
    "path": "qis_virt_lab/qbase.py",
@@ -879,7 +879,7 @@
    "source_path": "quantum_comm/legacy_paper_crane_enhanced.py",
    "size": 47609,
    "source_sha256": "7ac9d0bc1afe0b10794a83ad98428d6b6f728d883df2b44533c90a2895050f91",
-   "sha256": "7ac9d0bc1afe0b10794a83ad98428d6b6f728d883df2b44533c90a2895050f91"
+   "sha256": "7d31fea8f0885fb896df47dfb22a3acb4edafb846134d1818187d9f7ddce46e9"
   },
   {
    "path": "quantum_comm/protocol.py",
