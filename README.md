@@ -1,6 +1,9 @@
 # Weave Quantum — Quantum Primitives, Comm Backends, Virtual Lab & Device Physics
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/yuhang997613/weave-quantum/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/weave-quantum/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> Part of the **WeaveSummer** research portfolio — [all repositories](https://github.com/yuhang997613?tab=repositories).
+
 
 Python slice of the **WeaveSummer** compute-fabric monorepo. It carries three layers that
 actually execute — `quantum_base` (real linear-algebra quantum engine), `quantum_comm`
@@ -53,7 +56,7 @@ files are export scaffolding (`verify.py`, `Makefile`, CI, licence, docs, this R
 The library layer needs only CPython + NumPy:
 
 ```bash
-git clone https://github.com/weavesummer/weave-quantum.git && cd weave-quantum
+git clone https://github.com/yuhang997613/weave-quantum.git && cd weave-quantum
 
 python verify.py                                   # PASS: provenance, compile, README links
 python quantum_base/tests/test_quantum_base.py     # 475 passed, 0 failed
