@@ -1,5 +1,7 @@
 # Quantum Base & Communication Stack
 
+[![CI](https://github.com/yuhang997613/quantum-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/quantum-stack/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Quantum primitives and virtual simulator, communication/storage/orchestration backends, QKD protocols, virtual lab and teaching material.
 
 > One repository, one subproject. Part of a fine-grained portfolio extracted
