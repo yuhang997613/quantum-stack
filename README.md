@@ -8,8 +8,7 @@ teleportation / QEC** protocol flows, a **virtual lab** that bridges the simulat
 to a real RTL core (`qis_virt_lab`), and a **12-episode teaching-video package**
 (`qis_videos`).
 
-> One repository, one subproject. Part of a fine-grained portfolio extracted
-> from the WeaveSummer monorepo (source commit `a68ec4a0ce57ee1e455592095faafa563aa9da41`).
+> One repository, one subproject — part of the [open research portfolio](https://github.com/yuhang997613/research-portfolio). Extracted from the WeaveSummer monorepo (source commit `a68ec4a0ce57ee1e455592095faafa563aa9da41`).
 >
 > **What this is not.** There is no quantum hardware here and no claim of
 > quantum advantage. Every "quantum" object is a state vector / density matrix
